@@ -1,0 +1,53 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "b9a6e5c6-a1df-4ba8-8ccb-0820d0a0154a",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/b9a6e5c6-a1df-4ba8-8ccb-0820d0a0154a",
+ "signature": "3710 (poř.č. 2665)",
+ "parish": "Hlinsko, římskokatolická fara",
+ "district": "Chrudim",
+ "places": [
+  "Hlinsko"
+ ],
+ "place_codes": {
+  "Hlinsko": 409944
+ },
+ "records": {
+  "N": "1874–1894",
+  "iN": "1874–1894"
+ },
+ "scans": 527,
+ "language": "čeština",
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 104,
+   "type": "N",
+   "year": 1879,
+   "months": "I",
+   "page": "100",
+   "by": "VitZak"
+  },
+  {
+   "scan": 108,
+   "type": "N",
+   "year": 1879,
+   "months": "III",
+   "by": "VitZak"
+  },
+  {
+   "scan": 118,
+   "type": "N",
+   "year": 1879,
+   "months": "IX–X",
+   "by": "VitZak"
+  }
+ ],
+ "sources": [
+  {
+   "by": "VitZak",
+   "date": "2026-12-20"
+  }
+ ]
+}

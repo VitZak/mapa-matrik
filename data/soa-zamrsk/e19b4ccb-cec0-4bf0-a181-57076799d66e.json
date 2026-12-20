@@ -1,0 +1,74 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "e19b4ccb-cec0-4bf0-a181-57076799d66e",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/e19b4ccb-cec0-4bf0-a181-57076799d66e",
+ "signature": "R 13-9047",
+ "parish": "evangelický farní úřad H. V. Krouna",
+ "district": "Chrudim",
+ "places": [
+  "Krouna",
+  "Miřetín",
+  "Čachnov",
+  "Dědová",
+  "Františky",
+  "Kladno",
+  "Oldříš",
+  "Otradov",
+  "Pustá Kamenice",
+  "Rychnov",
+  "Skuteč"
+ ],
+ "place_codes": {
+  "Krouna": 75078,
+  "Miřetín": 95940,
+  "Čachnov": 18171,
+  "Dědová": 25330,
+  "Františky": 34703,
+  "Kladno": 65269,
+  "Oldříš": 110078,
+  "Otradov": 116629,
+  "Rychnov": 144088,
+  "Skuteč": 149161
+ },
+ "records": {
+  "O": "1921–1943"
+ },
+ "scans": 203,
+ "language": "čeština",
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 4,
+   "type": "O",
+   "year": 1921,
+   "page": "1",
+   "by": "VitZak"
+  },
+  {
+   "scan": 140,
+   "type": "O",
+   "year": 1935,
+   "by": "VitZak"
+  },
+  {
+   "scan": 164,
+   "type": "O",
+   "year": 1939,
+   "by": "VitZak"
+  },
+  {
+   "scan": 192,
+   "type": "O",
+   "year": 1942,
+   "by": "VitZak"
+  }
+ ],
+ "sources": [
+  {
+   "by": "VitZak",
+   "date": "2026-12-20"
+  }
+ ]
+}

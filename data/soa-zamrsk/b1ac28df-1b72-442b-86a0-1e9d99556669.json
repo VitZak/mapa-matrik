@@ -1,0 +1,91 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "b1ac28df-1b72-442b-86a0-1e9d99556669",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/b1ac28df-1b72-442b-86a0-1e9d99556669",
+ "signature": "227 (poř.č. 2672)",
+ "parish": "Hlinsko, římskokatolická fara",
+ "district": "Chrudim",
+ "places": [
+  "Hlinsko",
+  "Blatno",
+  "Pláňavy",
+  "Hamry",
+  "Studnice",
+  "Vítanov",
+  "Kouty",
+  "Stan",
+  "Srní",
+  "Horní Babákov",
+  "Horní Holetín",
+  "Dolní Holetín",
+  "Kameničky",
+  "Jeníkov"
+ ],
+ "place_codes": {
+  "Hlinsko": 409944,
+  "Blatno": 39349,
+  "Pláňavy": 410144,
+  "Hamry": 37087,
+  "Studnice": 158496,
+  "Vítanov": 182621,
+  "Kouty": 303534,
+  "Stan": 182613,
+  "Srní": 39390,
+  "Horní Babákov": 409952,
+  "Horní Holetín": 41131,
+  "Dolní Holetín": 41122,
+  "Jeníkov": 58351
+ },
+ "records": {
+  "O": "1785–1815",
+  "iO": "1785–1815"
+ },
+ "scans": 158,
+ "language": "čeština",
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 13,
+   "type": "O",
+   "year": 1789,
+   "months": "II–IX",
+   "page": "10",
+   "place": "Hlinsko",
+   "by": "VitZak"
+  },
+  {
+   "scan": 14,
+   "type": "O",
+   "year": 1789,
+   "months": "IX–XI",
+   "page": "11",
+   "place": "Hlinsko",
+   "by": "VitZak"
+  },
+  {
+   "scan": 25,
+   "type": "O",
+   "year": 1798,
+   "months": "II",
+   "page": "22",
+   "place": "Hlinsko",
+   "by": "VitZak"
+  },
+  {
+   "scan": 157,
+   "type": "iO",
+   "year": 1785,
+   "year_to": 1815,
+   "letters": "W",
+   "by": "VitZak"
+  }
+ ],
+ "sources": [
+  {
+   "by": "VitZak",
+   "date": "2026-12-20"
+  }
+ ]
+}

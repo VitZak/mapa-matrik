@@ -1,0 +1,84 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "93a0d0a0-cc5f-426c-8c56-a94773c4555b",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/93a0d0a0-cc5f-426c-8c56-a94773c4555b",
+ "signature": "229 (poř.č. 2674)",
+ "parish": "Hlinsko, římskokatolická fara",
+ "district": "Chrudim",
+ "places": [
+  "Blatno",
+  "Hamry",
+  "Hamřík",
+  "Hlinsko",
+  "Horní Babákov",
+  "Kouty",
+  "Medkovy Kopce",
+  "Pláňavy",
+  "Srní",
+  "Stan",
+  "Studnice",
+  "Vítanov",
+  "Zalíbené"
+ ],
+ "place_codes": {
+  "Blatno": 39349,
+  "Hamry": 37087,
+  "Hlinsko": 409944,
+  "Horní Babákov": 409952,
+  "Kouty": 303534,
+  "Medkovy Kopce": 139254,
+  "Pláňavy": 410144,
+  "Srní": 39390,
+  "Stan": 182613,
+  "Studnice": 158496,
+  "Vítanov": 182621,
+  "Zalíbené": 158500
+ },
+ "records": {
+  "O": "1832–1853",
+  "iO": "1832–1853"
+ },
+ "scans": 361,
+ "language": "čeština",
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 146,
+   "type": "O",
+   "year": 1841,
+   "months": "I",
+   "page": "72v",
+   "by": "VitZak"
+  },
+  {
+   "scan": 150,
+   "type": "O",
+   "year": 1841,
+   "page": "74v",
+   "by": "VitZak"
+  },
+  {
+   "scan": 356,
+   "type": "iO",
+   "year": 1832,
+   "letters": "T",
+   "by": "VitZak"
+  },
+  {
+   "scan": 358,
+   "type": "iO",
+   "year": 1832,
+   "year_to": 1841,
+   "letters": "U–W",
+   "by": "VitZak"
+  }
+ ],
+ "sources": [
+  {
+   "by": "VitZak",
+   "date": "2026-12-20"
+  }
+ ]
+}

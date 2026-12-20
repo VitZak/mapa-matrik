@@ -1,0 +1,60 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "8492f3da-6742-49da-ba2a-6796c4a4e09e",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/8492f3da-6742-49da-ba2a-6796c4a4e09e",
+ "signature": "228 (poř.č. 2673)",
+ "parish": "Hlinsko, římskokatolická fara",
+ "district": "Chrudim",
+ "places": [
+  "Hlinsko",
+  "Horní Babákov",
+  "Blatno",
+  "Hamry",
+  "Hamřík",
+  "Kouty",
+  "Pláňavy",
+  "Srní",
+  "Stan",
+  "Studnice",
+  "Vítanov",
+  "Zalíbené"
+ ],
+ "place_codes": {
+  "Hlinsko": 409944,
+  "Horní Babákov": 409952,
+  "Blatno": 39349,
+  "Hamry": 37087,
+  "Kouty": 303534,
+  "Pláňavy": 410144,
+  "Srní": 39390,
+  "Stan": 182613,
+  "Studnice": 158496,
+  "Vítanov": 182621,
+  "Zalíbené": 158500
+ },
+ "records": {
+  "O": "1815–1831",
+  "iO": "1815–1831"
+ },
+ "scans": 170,
+ "language": "čeština",
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 168,
+   "type": "iO",
+   "year": 1815,
+   "year_to": 1831,
+   "letters": "U–W",
+   "by": "VitZak"
+  }
+ ],
+ "sources": [
+  {
+   "by": "VitZak",
+   "date": "2026-12-20"
+  }
+ ]
+}

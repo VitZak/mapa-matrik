@@ -1,0 +1,103 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "9daaed87-8c75-4bac-9180-cb4546400681",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/9daaed87-8c75-4bac-9180-cb4546400681",
+ "signature": "230 (poř.č. 2679)",
+ "parish": "Hlinsko, římskokatolická fara",
+ "district": "Chrudim",
+ "places": [
+  "Hlinsko",
+  "Blatno",
+  "Dolní Holetín",
+  "Hamry",
+  "Hamřík",
+  "Horní Babákov",
+  "Horní Holetín",
+  "Kladno",
+  "Medkovy Kopce",
+  "Mrákotín",
+  "Oflenda",
+  "Pláňavy",
+  "Srní",
+  "Stan",
+  "Studnice",
+  "Stupník",
+  "Vítanov",
+  "Kameničky",
+  "Jeníkov",
+  "Krouna",
+  "Svratka",
+  "Včelákov"
+ ],
+ "place_codes": {
+  "Hlinsko": 409944,
+  "Blatno": 39349,
+  "Dolní Holetín": 41122,
+  "Hamry": 37087,
+  "Horní Babákov": 409952,
+  "Horní Holetín": 41131,
+  "Kladno": 65269,
+  "Medkovy Kopce": 139254,
+  "Mrákotín": 100021,
+  "Oflenda": 100030,
+  "Pláňavy": 410144,
+  "Srní": 39390,
+  "Stan": 182613,
+  "Studnice": 158496,
+  "Vítanov": 182621,
+  "Jeníkov": 58351,
+  "Krouna": 75078,
+  "Včelákov": 177377
+ },
+ "records": {
+  "Z": "1726–1785",
+  "iZ": "1726–1785"
+ },
+ "scans": 362,
+ "language": "latina",
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 261,
+   "type": "Z",
+   "year": 1774,
+   "year_to": 1775,
+   "page": "256",
+   "note": "na levé straně začíná rok 1775",
+   "by": "VitZak"
+  },
+  {
+   "scan": 290,
+   "type": "Z",
+   "year": 1779,
+   "months": "XI–XII",
+   "page": "285",
+   "by": "VitZak"
+  },
+  {
+   "scan": 358,
+   "type": "iZ",
+   "year": 1726,
+   "year_to": 1785,
+   "letters": "W–Z",
+   "by": "VitZak"
+  },
+  {
+   "scan": 360,
+   "type": "Z",
+   "year": 1745,
+   "year_to": 1781,
+   "page": "355",
+   "note": "mrtvě narození",
+   "by": "VitZak"
+  }
+ ],
+ "sources": [
+  {
+   "by": "VitZak",
+   "date": "2026-12-21"
+  }
+ ]
+}

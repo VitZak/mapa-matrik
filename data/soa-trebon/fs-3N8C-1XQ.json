@@ -1,0 +1,79 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "familysearch",
+ "portal_id": "fs-3N8C-1XQ",
+ "url": "https://www.familysearch.org/ark:/61903/3:1:3QS7-893W-968C?cc=1804263&wc=3N8C-1XQ%3A979674501%2C979920801%2C979984801%2C979985501",
+ "signature": "Volfířov, v. 7 (označení FamilySearch)",
+ "parish": "Volfířov",
+ "district": "Jindřichův Hradec",
+ "places": [
+  "Volfířov",
+  "Dolní Němčice",
+  "Řečice"
+ ],
+ "place_codes": {
+  "Volfířov": 184926,
+  "Dolní Němčice": 29840,
+  "Řečice": 144819
+ },
+ "records": {
+  "N": "1875–1896",
+  "O": "1875–1896",
+  "Z": "1875–1896"
+ },
+ "scans": 127,
+ "language": "čeština",
+ "points": [
+  {
+   "scan": 7,
+   "type": "O",
+   "year": 1877,
+   "page": "6",
+   "note": "číslování snímků podle FamilySearch",
+   "by": "VitZak"
+  },
+  {
+   "scan": 28,
+   "type": "N",
+   "year": 1875,
+   "page": "2",
+   "place": "Dolní Němčice",
+   "note": "číslování snímků podle FamilySearch",
+   "by": "VitZak"
+  },
+  {
+   "scan": 40,
+   "type": "N",
+   "year": 1878,
+   "page": "25",
+   "place": "Dolní Němčice",
+   "note": "číslování snímků podle FamilySearch",
+   "by": "VitZak"
+  },
+  {
+   "scan": 47,
+   "type": "N",
+   "year": 1880,
+   "year_to": 1881,
+   "page": "39–40",
+   "note": "rok 1881 začíná na pravé straně; číslo snímku podle FamilySearch",
+   "by": "VitZak"
+  },
+  {
+   "scan": 48,
+   "type": "N",
+   "year": 1881,
+   "months": "I–V",
+   "page": "41",
+   "note": "číslo snímku podle FamilySearch",
+   "by": "VitZak"
+  }
+ ],
+ "sources": [
+  {
+   "by": "VitZak",
+   "date": "2026-12-20"
+  }
+ ]
+}

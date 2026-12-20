@@ -1,0 +1,38 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "c690d567-8003-4fa3-a8c8-ff39e28f6b0a",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/c690d567-8003-4fa3-a8c8-ff39e28f6b0a",
+ "signature": "2923 (poř.č. 4062)",
+ "parish": "Chotěboř, římskokatolická fara",
+ "district": "Havlíčkův Brod",
+ "places": [
+  "Dobkov"
+ ],
+ "place_codes": {
+  "Dobkov": 123048
+ },
+ "records": {
+  "N": "1879–1900"
+ },
+ "scans": 44,
+ "language": "čeština",
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 4,
+   "type": "N",
+   "year": 1879,
+   "months": "VII–X",
+   "page": "1",
+   "by": "VitZak"
+  }
+ ],
+ "sources": [
+  {
+   "by": "VitZak",
+   "date": "2026-12-20"
+  }
+ ]
+}

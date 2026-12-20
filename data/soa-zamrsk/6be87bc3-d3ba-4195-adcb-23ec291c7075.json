@@ -1,0 +1,55 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "6be87bc3-d3ba-4195-adcb-23ec291c7075",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/6be87bc3-d3ba-4195-adcb-23ec291c7075",
+ "signature": "223 (poř.č. 2662)",
+ "parish": "Hlinsko, římskokatolická fara",
+ "district": "Chrudim",
+ "places": [
+  "Hlinsko"
+ ],
+ "place_codes": {
+  "Hlinsko": 409944
+ },
+ "records": {
+  "N": "1836–1852",
+  "iN": "1836–1852"
+ },
+ "scans": 373,
+ "language": "čeština",
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 60,
+   "type": "N",
+   "year": 1839,
+   "months": "VIII",
+   "page": "56",
+   "by": "VitZak"
+  },
+  {
+   "scan": 68,
+   "type": "N",
+   "year": 1839,
+   "months": "XII",
+   "page": "64",
+   "by": "VitZak"
+  },
+  {
+   "scan": 109,
+   "type": "N",
+   "year": 1842,
+   "months": "I",
+   "page": "105",
+   "by": "VitZak"
+  }
+ ],
+ "sources": [
+  {
+   "by": "VitZak",
+   "date": "2026-12-20"
+  }
+ ]
+}

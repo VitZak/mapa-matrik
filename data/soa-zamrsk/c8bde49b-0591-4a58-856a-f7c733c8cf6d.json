@@ -14,6 +14,15 @@
  "order": "chronological",
  "points": [
   {
+   "scan": 90,
+   "type": "Z",
+   "year": 1828,
+   "year_to": 1829,
+   "page": "170–171",
+   "place": "Hlinsko",
+   "by": "VitZak"
+  },
+  {
    "scan": 260,
    "type": "iZ",
    "letters": "A",
@@ -57,12 +66,36 @@
    "year_to": 1839,
    "letters": "R",
    "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 300,
+   "type": "iZ",
+   "year": 1813,
+   "year_to": 1830,
+   "letters": "W",
+   "by": "VitZak"
   }
  ],
  "sources": [
   {
    "by": "agentperi1492-cell",
    "date": "2026-12-14"
+  },
+  {
+   "by": "VitZak",
+   "date": "2026-12-21"
   }
- ]
+ ],
+ "district": "Chrudim",
+ "places": [
+  "Hlinsko",
+  "Horní Babákov",
+  "Blatno"
+ ],
+ "place_codes": {
+  "Hlinsko": 409944,
+  "Horní Babákov": 409952,
+  "Blatno": 39349
+ },
+ "language": "němčina, čeština"
 }

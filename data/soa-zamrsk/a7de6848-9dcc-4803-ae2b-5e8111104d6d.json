@@ -1,0 +1,87 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "a7de6848-9dcc-4803-ae2b-5e8111104d6d",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/a7de6848-9dcc-4803-ae2b-5e8111104d6d",
+ "signature": "226 (poř.č. 2671)",
+ "parish": "Hlinsko, římskokatolická fara",
+ "district": "Chrudim",
+ "places": [
+  "Hlinsko",
+  "Blatno",
+  "Dolní Holetín",
+  "Hamry",
+  "Hamřík",
+  "Horní Babákov",
+  "Horní Holetín",
+  "Kladno",
+  "Medkovy Kopce",
+  "Mrákotín",
+  "Oflenda",
+  "Pláňavy",
+  "Srní",
+  "Stan",
+  "Studnice",
+  "Svatojánské Lázně",
+  "Vítanov",
+  "Zalíbené",
+  "Kameničky",
+  "Dědová",
+  "Jeníkov",
+  "Lány",
+  "Lhoty"
+ ],
+ "place_codes": {
+  "Hlinsko": 409944,
+  "Blatno": 39349,
+  "Dolní Holetín": 41122,
+  "Hamry": 37087,
+  "Horní Babákov": 409952,
+  "Horní Holetín": 41131,
+  "Kladno": 65269,
+  "Medkovy Kopce": 139254,
+  "Mrákotín": 100021,
+  "Oflenda": 100030,
+  "Pláňavy": 410144,
+  "Srní": 39390,
+  "Stan": 182613,
+  "Studnice": 158496,
+  "Vítanov": 182621,
+  "Zalíbené": 158500,
+  "Dědová": 25330,
+  "Jeníkov": 58351,
+  "Lány": 16586,
+  "Lhoty": 184993
+ },
+ "records": {
+  "O": "1764–1785",
+  "iO": "1764–1785"
+ },
+ "scans": 118,
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 116,
+   "type": "iO",
+   "year": 1764,
+   "year_to": 1785,
+   "letters": "A–B",
+   "by": "VitZak"
+  },
+  {
+   "scan": 118,
+   "type": "iO",
+   "year": 1764,
+   "year_to": 1785,
+   "letters": "T–Z",
+   "by": "VitZak"
+  }
+ ],
+ "sources": [
+  {
+   "by": "VitZak",
+   "date": "2026-12-21"
+  }
+ ]
+}
