@@ -1,0 +1,100 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "1d813421-b032-4f09-982f-2f585db5c3aa",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/1d813421-b032-4f09-982f-2f585db5c3aa",
+ "signature": "724",
+ "parish": "Libice nad Doubravou",
+ "records": {
+  "N": "1774–1784"
+ },
+ "scans": 79,
+ "language": "latina",
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 21,
+   "type": "N",
+   "year": 1776,
+   "months": "V–VII",
+   "page": "34–35",
+   "by": "VitZak"
+  },
+  {
+   "scan": 24,
+   "type": "N",
+   "year": 1776,
+   "year_to": 1777,
+   "months": "XI–I",
+   "page": "40–41",
+   "by": "VitZak"
+  },
+  {
+   "scan": 30,
+   "type": "N",
+   "year": 1778,
+   "months": "I–II",
+   "page": "52–53",
+   "by": "VitZak"
+  },
+  {
+   "scan": 39,
+   "type": "N",
+   "year": 1779,
+   "months": "VIII–X",
+   "page": "70–71",
+   "by": "VitZak"
+  },
+  {
+   "scan": 41,
+   "type": "N",
+   "year": 1779,
+   "year_to": 1780,
+   "months": "XII–II",
+   "page": "74–75",
+   "by": "VitZak"
+  },
+  {
+   "scan": 48,
+   "type": "N",
+   "year": 1780,
+   "year_to": 1781,
+   "months": "XII–I",
+   "page": "88–89",
+   "by": "VitZak"
+  },
+  {
+   "scan": 56,
+   "type": "N",
+   "year": 1781,
+   "year_to": 1782,
+   "months": "XII–II",
+   "page": "104–105",
+   "by": "VitZak"
+  },
+  {
+   "scan": 62,
+   "type": "N",
+   "year": 1782,
+   "year_to": 1783,
+   "months": "XII–II",
+   "page": "116–117",
+   "by": "VitZak"
+  },
+  {
+   "scan": 67,
+   "type": "N",
+   "year": 1783,
+   "months": "IX–X",
+   "page": "124–125",
+   "by": "VitZak"
+  }
+ ],
+ "sources": [
+  {
+   "by": "VitZak",
+   "date": "2026-12-21"
+  }
+ ]
+}

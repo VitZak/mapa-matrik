@@ -1,0 +1,64 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "0ce1f12d-c44e-4437-b58a-672be1d9d927",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/0ce1f12d-c44e-4437-b58a-672be1d9d927",
+ "signature": "554 (poř.č. 178)",
+ "parish": "Běstvina, římskokatolická fara",
+ "district": "Chrudim",
+ "places": [
+  "Běstvina",
+  "Dolní Počátky",
+  "Horní Počátky",
+  "Drhotín",
+  "Javorka",
+  "Křížovka",
+  "Kubíkovy Duby",
+  "Lhotka",
+  "Ostružno",
+  "Rostejn",
+  "Skalka",
+  "Spačice",
+  "Lomy",
+  "Zbohov"
+ ],
+ "place_codes": {
+  "Běstvina": 3247,
+  "Javorka": 123081,
+  "Kubíkovy Duby": 170721,
+  "Rostejn": 3271,
+  "Spačice": 3280
+ },
+ "records": {
+  "O": "1766–1823"
+ },
+ "scans": 66,
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 45,
+   "type": "O",
+   "year": 1787,
+   "year_to": 1794,
+   "page": "84–85",
+   "place": "Počátky",
+   "by": "VitZak"
+  },
+  {
+   "scan": 46,
+   "type": "O",
+   "year": 1794,
+   "year_to": 1802,
+   "page": "86–87",
+   "place": "Počátky",
+   "by": "VitZak"
+  }
+ ],
+ "sources": [
+  {
+   "by": "VitZak",
+   "date": "2026-12-21"
+  }
+ ]
+}

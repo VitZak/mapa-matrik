@@ -1,0 +1,72 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "f07b15d5-76a6-462b-b645-0f392cd3992d",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/f07b15d5-76a6-462b-b645-0f392cd3992d",
+ "signature": "2963 (poř.č. 4080)",
+ "parish": "Chotěboř, římskokatolická fara",
+ "district": "Havlíčkův Brod",
+ "places": [
+  "Chotěboř",
+  "Bezlejov",
+  "Dobkov",
+  "Jahodov",
+  "Klouzovy",
+  "Marieves",
+  "Nemojov",
+  "Nový Dvůr",
+  "Příjemky",
+  "Skuhrovec",
+  "Svinný",
+  "Zálesí",
+  "Zastrání"
+ ],
+ "place_codes": {
+  "Chotěboř": 409502,
+  "Dobkov": 123048,
+  "Jahodov": 142387,
+  "Klouzovy": 102687,
+  "Nový Dvůr": 105856,
+  "Příjemky": 135984,
+  "Svinný": 160873
+ },
+ "records": {
+  "iN": "1835–1875"
+ },
+ "scans": 105,
+ "language": "němčina, čeština",
+ "points": [
+  {
+   "scan": 60,
+   "type": "iN",
+   "year": 1859,
+   "year_to": 1861,
+   "letters": "P",
+   "by": "VitZak"
+  },
+  {
+   "scan": 66,
+   "type": "iN",
+   "year": 1835,
+   "year_to": 1837,
+   "letters": "P",
+   "note": "pravá strana; levá je P 1869–1870",
+   "by": "VitZak"
+  },
+  {
+   "scan": 68,
+   "type": "iN",
+   "year": 1842,
+   "year_to": 1847,
+   "letters": "P",
+   "by": "VitZak"
+  }
+ ],
+ "sources": [
+  {
+   "by": "VitZak",
+   "date": "2026-12-21"
+  }
+ ]
+}

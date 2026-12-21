@@ -1,0 +1,44 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "7979",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/7979",
+ "signature": "17099",
+ "parish": "Brno – Neposkvrněné početí P. Marie na Křenové",
+ "places": [
+  "Brno"
+ ],
+ "records": {
+  "O": "1892–1905"
+ },
+ "scans": 380,
+ "language": "čeština, němčina",
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 101,
+   "type": "O",
+   "year": 1896,
+   "months": "VII",
+   "page": "192",
+   "note": "tomus V",
+   "by": "VitZak"
+  },
+  {
+   "scan": 105,
+   "type": "O",
+   "year": 1896,
+   "months": "IX",
+   "page": "200",
+   "note": "tomus V",
+   "by": "VitZak"
+  }
+ ],
+ "sources": [
+  {
+   "by": "VitZak",
+   "date": "2026-12-21"
+  }
+ ]
+}

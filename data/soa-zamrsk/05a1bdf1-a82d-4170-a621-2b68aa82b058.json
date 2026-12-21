@@ -1,0 +1,48 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "05a1bdf1-a82d-4170-a621-2b68aa82b058",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/05a1bdf1-a82d-4170-a621-2b68aa82b058",
+ "signature": "757",
+ "parish": "Modletín",
+ "district": "Havlíčkův Brod",
+ "places": [
+  "Modletín",
+  "Horní Bradlo",
+  "Dolní Bradlo",
+  "Chloumek",
+  "Hostětínky",
+  "Kubátka",
+  "Nehodovka"
+ ],
+ "place_codes": {
+  "Modletín": 143693,
+  "Chloumek": 51390,
+  "Hostětínky": 409570,
+  "Nehodovka": 409545
+ },
+ "records": {
+  "Z": "1787–1810"
+ },
+ "scans": 76,
+ "language": "čeština",
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 45,
+   "type": "Z",
+   "year": 1787,
+   "year_to": 1791,
+   "page": "109",
+   "place": "Nehodovka",
+   "by": "VitZak"
+  }
+ ],
+ "sources": [
+  {
+   "by": "VitZak",
+   "date": "2026-12-21"
+  }
+ ]
+}

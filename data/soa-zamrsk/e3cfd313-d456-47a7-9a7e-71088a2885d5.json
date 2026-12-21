@@ -1,0 +1,47 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "e3cfd313-d456-47a7-9a7e-71088a2885d5",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/e3cfd313-d456-47a7-9a7e-71088a2885d5",
+ "signature": "2920 (poř.č. 4068)",
+ "parish": "Chotěboř, římskokatolická fara",
+ "district": "Havlíčkův Brod",
+ "places": [
+  "Chotěboř"
+ ],
+ "place_codes": {
+  "Chotěboř": 409502
+ },
+ "records": {
+  "O": "1856–1881"
+ },
+ "scans": 194,
+ "language": "čeština",
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 120,
+   "type": "O",
+   "year": 1871,
+   "page": "118",
+   "place": "Chotěboř",
+   "by": "VitZak"
+  },
+  {
+   "scan": 190,
+   "type": "O",
+   "year": 1880,
+   "year_to": 1881,
+   "page": "188",
+   "place": "Chotěboř",
+   "by": "VitZak"
+  }
+ ],
+ "sources": [
+  {
+   "by": "VitZak",
+   "date": "2026-12-21"
+  }
+ ]
+}

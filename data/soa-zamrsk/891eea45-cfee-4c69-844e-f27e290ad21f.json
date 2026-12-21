@@ -1,0 +1,58 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "891eea45-cfee-4c69-844e-f27e290ad21f",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/891eea45-cfee-4c69-844e-f27e290ad21f",
+ "signature": "748",
+ "parish": "Libice nad Doubravou / Modletín",
+ "district": "Havlíčkův Brod",
+ "places": [
+  "Dolní Bradlo",
+  "Horní Bradlo",
+  "Hostětínky",
+  "Kubátka",
+  "Chloumek",
+  "Křemenice",
+  "Lipka",
+  "Modletín",
+  "Nehodovka"
+ ],
+ "place_codes": {
+  "Hostětínky": 409570,
+  "Chloumek": 51390,
+  "Křemenice": 51403,
+  "Modletín": 143693,
+  "Nehodovka": 409545
+ },
+ "records": {
+  "N": "1784–1793"
+ },
+ "scans": 52,
+ "language": "němčina, čeština",
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 32,
+   "type": "title",
+   "year": 1784,
+   "page": "30",
+   "place": "Nehodovka",
+   "by": "VitZak"
+  },
+  {
+   "scan": 33,
+   "type": "N",
+   "year": 1784,
+   "year_to": 1787,
+   "place": "Nehodovka",
+   "by": "VitZak"
+  }
+ ],
+ "sources": [
+  {
+   "by": "VitZak",
+   "date": "2026-12-21"
+  }
+ ]
+}

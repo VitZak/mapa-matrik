@@ -1,0 +1,61 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "1e6a3795-7ba5-4aaf-ae38-679a11cfd916",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/1e6a3795-7ba5-4aaf-ae38-679a11cfd916",
+ "signature": "550 (poř.č. 173)",
+ "parish": "Běstvina, římskokatolická fara",
+ "district": "Chrudim",
+ "places": [
+  "Běstvina",
+  "Dolní Počátky",
+  "Horní Počátky",
+  "Drhotín",
+  "Javorka",
+  "Křížovka",
+  "Kubíkovy Duby",
+  "Lhotka",
+  "Ostružno",
+  "Spačice",
+  "Skalka"
+ ],
+ "place_codes": {
+  "Běstvina": 3247,
+  "Javorka": 123081,
+  "Kubíkovy Duby": 170721,
+  "Spačice": 3280
+ },
+ "records": {
+  "N": "1766–1799"
+ },
+ "scans": 130,
+ "language": "latina",
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 23,
+   "type": "N",
+   "year": 1770,
+   "year_to": 1771,
+   "months": "XI–I",
+   "page": "36–37",
+   "by": "VitZak"
+  },
+  {
+   "scan": 26,
+   "type": "N",
+   "year": 1771,
+   "year_to": 1772,
+   "months": "XII–VI",
+   "page": "42–43",
+   "by": "VitZak"
+  }
+ ],
+ "sources": [
+  {
+   "by": "VitZak",
+   "date": "2026-12-21"
+  }
+ ]
+}

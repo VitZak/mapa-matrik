@@ -11,6 +11,20 @@
  },
  "points": [
   {
+   "scan": 13,
+   "type": "N",
+   "year": 1822,
+   "page": "fol. 11",
+   "by": "VitZak"
+  },
+  {
+   "scan": 17,
+   "type": "N",
+   "year": 1823,
+   "page": "fol. 15",
+   "by": "VitZak"
+  },
+  {
    "scan": 61,
    "type": "N",
    "year": 1836,
@@ -21,6 +35,10 @@
   {
    "by": "schranka",
    "date": "2026-12-20"
+  },
+  {
+   "by": "VitZak",
+   "date": "2026-12-21"
   }
  ],
  "scans": 93

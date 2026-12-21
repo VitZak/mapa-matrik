@@ -1,0 +1,77 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "f284f50a-d5f7-4caf-89a1-51d3df8b7e80",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/f284f50a-d5f7-4caf-89a1-51d3df8b7e80",
+ "signature": "721",
+ "parish": "Libice nad Doubravou",
+ "district": "Havlíčkův Brod",
+ "places": [
+  "Libice nad Doubravou",
+  "Nehodovka",
+  "Chloumek",
+  "Studenec",
+  "Bradlo"
+ ],
+ "place_codes": {
+  "Libice nad Doubravou": 82741,
+  "Nehodovka": 409545,
+  "Chloumek": 51390
+ },
+ "records": {
+  "N": "1679–1738",
+  "O": "1679–1738",
+  "Z": "1679–1738"
+ },
+ "scans": 421,
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 127,
+   "type": "N",
+   "year": 1715,
+   "months": "I–III",
+   "page": "242–243",
+   "by": "VitZak"
+  },
+  {
+   "scan": 135,
+   "type": "N",
+   "year": 1716,
+   "months": "V–VII",
+   "page": "258–259",
+   "by": "VitZak"
+  },
+  {
+   "scan": 163,
+   "type": "N",
+   "year": 1721,
+   "months": "III–VI",
+   "page": "314–315",
+   "by": "VitZak"
+  },
+  {
+   "scan": 180,
+   "type": "N",
+   "year": 1724,
+   "months": "V–VIII",
+   "page": "348–349",
+   "by": "VitZak"
+  },
+  {
+   "scan": 185,
+   "type": "N",
+   "year": 1725,
+   "months": "IV–VII",
+   "page": "358–359",
+   "by": "VitZak"
+  }
+ ],
+ "sources": [
+  {
+   "by": "VitZak",
+   "date": "2026-12-21"
+  }
+ ]
+}

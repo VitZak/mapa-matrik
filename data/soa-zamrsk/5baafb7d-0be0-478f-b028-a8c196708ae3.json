@@ -1,0 +1,53 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "5baafb7d-0be0-478f-b028-a8c196708ae3",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/5baafb7d-0be0-478f-b028-a8c196708ae3",
+ "signature": "679 (poř.č. 4058)",
+ "parish": "Chotěboř, římskokatolická fara",
+ "district": "Havlíčkův Brod",
+ "places": [
+  "Dobkov",
+  "Jahodov",
+  "Nemojov",
+  "Klouzovy",
+  "Nový Dvůr",
+  "Marieves",
+  "Svinný",
+  "Bezlejov",
+  "Skuhrovec",
+  "Zálesí",
+  "Zastrání"
+ ],
+ "place_codes": {
+  "Dobkov": 123048,
+  "Jahodov": 142387,
+  "Klouzovy": 102687,
+  "Nový Dvůr": 105856,
+  "Svinný": 160873
+ },
+ "records": {
+  "N": "1822–1846"
+ },
+ "scans": 140,
+ "language": "čeština",
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 30,
+   "type": "N",
+   "year": 1845,
+   "year_to": 1846,
+   "page": "52–53",
+   "place": "Dobkov",
+   "by": "VitZak"
+  }
+ ],
+ "sources": [
+  {
+   "by": "VitZak",
+   "date": "2026-12-21"
+  }
+ ]
+}

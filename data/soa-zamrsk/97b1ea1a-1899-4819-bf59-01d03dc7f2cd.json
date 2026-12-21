@@ -15,6 +15,18 @@
  "order": "chronological",
  "points": [
   {
+   "scan": 10,
+   "type": "iO",
+   "letters": "J–K",
+   "by": "VitZak"
+  },
+  {
+   "scan": 16,
+   "type": "iO",
+   "letters": "P",
+   "by": "VitZak"
+  },
+  {
    "scan": 81,
    "type": "iZ",
    "letters": "H",
@@ -25,6 +37,12 @@
    "type": "iZ",
    "letters": "H",
    "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 85,
+   "type": "iZ",
+   "letters": "K",
+   "by": "VitZak"
   },
   {
    "scan": 98,
@@ -43,6 +61,10 @@
   {
    "by": "agentperi1492-cell",
    "date": "2026-12-14"
+  },
+  {
+   "by": "VitZak",
+   "date": "2026-12-21"
   }
  ]
 }

@@ -1,0 +1,63 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "4e0bf623-209b-4d6f-bf48-f49a05b17a33",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/4e0bf623-209b-4d6f-bf48-f49a05b17a33",
+ "signature": "736 (poř.č. 6213)",
+ "parish": "Libice nad Doubravou, římskokatolická fara",
+ "district": "Havlíčkův Brod",
+ "places": [
+  "Libice nad Doubravou",
+  "Hůrka",
+  "Kroměšín"
+ ],
+ "place_codes": {
+  "Libice nad Doubravou": 82741
+ },
+ "records": {
+  "O": "1784–1835"
+ },
+ "scans": 24,
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 7,
+   "type": "O",
+   "year": 1787,
+   "year_to": 1788,
+   "page": "4–5",
+   "by": "VitZak"
+  },
+  {
+   "scan": 10,
+   "type": "O",
+   "year": 1795,
+   "year_to": 1799,
+   "page": "10–11",
+   "by": "VitZak"
+  },
+  {
+   "scan": 14,
+   "type": "O",
+   "year": 1813,
+   "year_to": 1816,
+   "page": "fol. 18–19",
+   "by": "VitZak"
+  },
+  {
+   "scan": 15,
+   "type": "O",
+   "year": 1816,
+   "year_to": 1819,
+   "page": "fol. 20–21",
+   "by": "VitZak"
+  }
+ ],
+ "sources": [
+  {
+   "by": "VitZak",
+   "date": "2026-12-21"
+  }
+ ]
+}
