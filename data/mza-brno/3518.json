@@ -1,0 +1,57 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "3518",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/3518",
+ "signature": "Matriky, kniha č. 676",
+ "parish": "Olešnice",
+ "places": [
+  "Olešnice",
+  "Crhov",
+  "Kněževes",
+  "Křtěnov",
+  "Lhota u Olešnice",
+  "Ústup"
+ ],
+ "place_codes": {
+  "Olešnice": 110418,
+  "Crhov": 17922,
+  "Kněževes": 66885,
+  "Křtěnov": 76694,
+  "Lhota u Olešnice": 81205,
+  "Ústup": 142379
+ },
+ "records": {
+  "Z": "1790–1830"
+ },
+ "scans": 201,
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 127,
+   "type": "Z",
+   "year": 1790,
+   "year_to": 1793,
+   "page": "1",
+   "place": "Kněževes",
+   "note": "na této straně jsou zapsáni zemřelí ze Lhoty",
+   "by": "VitZak"
+  },
+  {
+   "scan": 141,
+   "type": "Z",
+   "year": 1803,
+   "year_to": 1805,
+   "page": "6–7",
+   "place": "Lhota",
+   "by": "VitZak"
+  }
+ ],
+ "sources": [
+  {
+   "by": "VitZak",
+   "date": "2026-12-23"
+  }
+ ]
+}

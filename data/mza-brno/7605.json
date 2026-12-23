@@ -1,0 +1,66 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "7605",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/7605",
+ "signature": "6642",
+ "parish": "Kostelní Myslová",
+ "places": [
+  "Kostelní Myslová",
+  "Horní Myslová",
+  "Myslůvka",
+  "Mysletice",
+  "Zadní Vydří",
+  "Černíč",
+  "Olší"
+ ],
+ "place_codes": {
+  "Kostelní Myslová": 70530,
+  "Horní Myslová": 43583,
+  "Myslůvka": 20141,
+  "Mysletice": 100544,
+  "Zadní Vydří": 100561,
+  "Černíč": 20133,
+  "Olší": 100552
+ },
+ "records": {
+  "Z": "1784–1860"
+ },
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 14,
+   "type": "Z",
+   "year": 1805,
+   "year_to": 1806,
+   "page": "25–26",
+   "place": "Kostelní Myslová",
+   "by": "VitZak"
+  },
+  {
+   "scan": 86,
+   "type": "Z",
+   "year": 1836,
+   "year_to": 1845,
+   "page": "25–26",
+   "place": "Myslůvka",
+   "by": "VitZak"
+  },
+  {
+   "scan": 88,
+   "type": "Z",
+   "year": 1846,
+   "year_to": 1855,
+   "page": "27–28",
+   "place": "Myslůvka",
+   "by": "VitZak"
+  }
+ ],
+ "sources": [
+  {
+   "by": "VitZak",
+   "date": "2026-12-23"
+  }
+ ]
+}

@@ -1,0 +1,119 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "7602",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/7602",
+ "signature": "6635",
+ "parish": "Kostelní Myslová",
+ "places": [
+  "Kostelní Myslová",
+  "Horní Myslová",
+  "Myslůvka",
+  "Mysletice",
+  "Zadní Vydří",
+  "Černíč",
+  "Olší"
+ ],
+ "place_codes": {
+  "Kostelní Myslová": 70530,
+  "Horní Myslová": 43583,
+  "Myslůvka": 20141,
+  "Mysletice": 100544,
+  "Zadní Vydří": 100561,
+  "Černíč": 20133,
+  "Olší": 100552
+ },
+ "records": {
+  "N": "1784–1852"
+ },
+ "language": "němčina",
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 318,
+   "type": "N",
+   "year": 1833,
+   "year_to": 1835,
+   "page": "50",
+   "place": "Zadní Vydří",
+   "by": "VitZak"
+  },
+  {
+   "scan": 330,
+   "type": "N",
+   "year": 1795,
+   "page": "8",
+   "place": "Černíč",
+   "by": "VitZak"
+  },
+  {
+   "scan": 331,
+   "type": "N",
+   "year": 1796,
+   "year_to": 1797,
+   "page": "9",
+   "place": "Černíč",
+   "by": "VitZak"
+  },
+  {
+   "scan": 333,
+   "type": "N",
+   "year": 1799,
+   "year_to": 1800,
+   "page": "11",
+   "place": "Černíč",
+   "by": "VitZak"
+  },
+  {
+   "scan": 341,
+   "type": "N",
+   "year": 1808,
+   "year_to": 1809,
+   "page": "18",
+   "place": "Černíč",
+   "by": "VitZak"
+  },
+  {
+   "scan": 342,
+   "type": "N",
+   "year": 1810,
+   "page": "19",
+   "place": "Černíč",
+   "by": "VitZak"
+  },
+  {
+   "scan": 343,
+   "type": "N",
+   "year": 1811,
+   "year_to": 1812,
+   "page": "20",
+   "place": "Černíč",
+   "by": "VitZak"
+  },
+  {
+   "scan": 344,
+   "type": "N",
+   "year": 1812,
+   "year_to": 1813,
+   "page": "21",
+   "place": "Černíč",
+   "by": "VitZak"
+  },
+  {
+   "scan": 345,
+   "type": "N",
+   "year": 1814,
+   "year_to": 1815,
+   "page": "22",
+   "place": "Černíč",
+   "by": "VitZak"
+  }
+ ],
+ "sources": [
+  {
+   "by": "VitZak",
+   "date": "2026-12-23"
+  }
+ ]
+}

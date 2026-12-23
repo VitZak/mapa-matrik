@@ -1,0 +1,38 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "2b9ad5a4-d50f-4928-86a7-70eea665826b",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/2b9ad5a4-d50f-4928-86a7-70eea665826b",
+ "signature": "138",
+ "parish": "Ronov nad Doubravou",
+ "records": {
+  "N": "1804–1847"
+ },
+ "points": [
+  {
+   "scan": 57,
+   "type": "N",
+   "year": 1819,
+   "year_to": 1821,
+   "page": "108–109",
+   "place": "Třemošnice",
+   "by": "VitZak"
+  },
+  {
+   "scan": 59,
+   "type": "N",
+   "year": 1823,
+   "year_to": 1824,
+   "page": "112–113",
+   "place": "Třemošnice",
+   "by": "VitZak"
+  }
+ ],
+ "sources": [
+  {
+   "by": "VitZak",
+   "date": "2026-12-23"
+  }
+ ]
+}

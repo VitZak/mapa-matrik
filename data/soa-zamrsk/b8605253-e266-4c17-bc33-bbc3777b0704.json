@@ -59,6 +59,27 @@
    "by": "schranka"
   },
   {
+   "scan": 135,
+   "type": "O",
+   "year": 1860,
+   "page": "182",
+   "place": "Krucemburk",
+   "by": "VitZak"
+  },
+  {
+   "scan": 136,
+   "type": "O",
+   "year": 1861,
+   "page": "183",
+   "by": "VitZak"
+  },
+  {
+   "scan": 138,
+   "type": "O",
+   "year": 1862,
+   "by": "VitZak"
+  },
+  {
    "scan": 162,
    "type": "O",
    "year": 1876,
@@ -69,6 +90,10 @@
   {
    "by": "schranka",
    "date": "2026-12-01"
+  },
+  {
+   "by": "VitZak",
+   "date": "2026-12-23"
   }
  ],
  "scans": 177

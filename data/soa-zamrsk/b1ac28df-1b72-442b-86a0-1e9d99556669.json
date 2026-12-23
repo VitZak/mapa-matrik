@@ -74,6 +74,33 @@
    "by": "VitZak"
   },
   {
+   "scan": 104,
+   "type": "O",
+   "year": 1807,
+   "year_to": 1809,
+   "page": "158",
+   "place": "Hamry",
+   "by": "VitZak"
+  },
+  {
+   "scan": 110,
+   "type": "O",
+   "year": 1793,
+   "year_to": 1797,
+   "page": "164",
+   "place": "Studnice",
+   "by": "VitZak"
+  },
+  {
+   "scan": 119,
+   "type": "O",
+   "year": 1811,
+   "year_to": 1812,
+   "page": "173",
+   "place": "Studnice",
+   "by": "VitZak"
+  },
+  {
    "scan": 157,
    "type": "iO",
    "year": 1785,
@@ -86,6 +113,10 @@
   {
    "by": "VitZak",
    "date": "2026-12-20"
+  },
+  {
+   "by": "VitZak",
+   "date": "2026-12-23"
   }
  ]
 }

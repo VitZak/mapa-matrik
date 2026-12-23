@@ -1,0 +1,35 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "8ce8f670-9ee8-46d5-a80f-3ae30fdaf9e2",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/8ce8f670-9ee8-46d5-a80f-3ae30fdaf9e2",
+ "signature": "217A",
+ "parish": "Hlinsko",
+ "records": {
+  "iN": "1732–1765",
+  "iO": "1732–1763"
+ },
+ "scans": 37,
+ "points": [
+  {
+   "scan": 27,
+   "type": "iN",
+   "letters": "T–W",
+   "note": "rejstřík podle dětí, W začíná vpravo, okraje poškozené",
+   "by": "VitZak"
+  },
+  {
+   "scan": 35,
+   "type": "iO",
+   "letters": "T–W",
+   "by": "VitZak"
+  }
+ ],
+ "sources": [
+  {
+   "by": "VitZak",
+   "date": "2026-12-23"
+  }
+ ]
+}

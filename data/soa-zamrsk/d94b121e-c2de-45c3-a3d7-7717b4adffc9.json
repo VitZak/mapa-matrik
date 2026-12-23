@@ -1,0 +1,40 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "d94b121e-c2de-45c3-a3d7-7717b4adffc9",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/d94b121e-c2de-45c3-a3d7-7717b4adffc9",
+ "signature": "217",
+ "parish": "Hlinsko",
+ "records": {
+  "N": "1732–1765",
+  "O": "1732–1763"
+ },
+ "scans": 436,
+ "language": "latina",
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 83,
+   "type": "N",
+   "year": 1740,
+   "months": "III–V",
+   "page": "79",
+   "by": "VitZak"
+  },
+  {
+   "scan": 122,
+   "type": "N",
+   "year": 1746,
+   "months": "IV–VI",
+   "page": "118",
+   "by": "VitZak"
+  }
+ ],
+ "sources": [
+  {
+   "by": "VitZak",
+   "date": "2026-12-23"
+  }
+ ]
+}

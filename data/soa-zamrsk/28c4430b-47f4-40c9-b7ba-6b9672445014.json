@@ -1,0 +1,95 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "28c4430b-47f4-40c9-b7ba-6b9672445014",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/28c4430b-47f4-40c9-b7ba-6b9672445014",
+ "signature": "220",
+ "parish": "Hlinsko",
+ "district": "Chrudim",
+ "places": [
+  "Hlinsko",
+  "Horní Babákov",
+  "Blatno",
+  "Hamry",
+  "Hamřík",
+  "Kouty",
+  "Pláňavy",
+  "Srní",
+  "Stan",
+  "Studnice",
+  "Vítanov",
+  "Zalíbené"
+ ],
+ "place_codes": {
+  "Hlinsko": 409944,
+  "Horní Babákov": 409952,
+  "Blatno": 39349,
+  "Hamry": 37087,
+  "Kouty": 303534,
+  "Pláňavy": 410144,
+  "Srní": 39390,
+  "Stan": 182613,
+  "Studnice": 158496,
+  "Vítanov": 182621,
+  "Zalíbené": 158500
+ },
+ "records": {
+  "N": "1799–1815",
+  "iN": "1799–1815"
+ },
+ "scans": 359,
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 315,
+   "type": "N",
+   "year": 1800,
+   "year_to": 1803,
+   "page": "343",
+   "place": "Zalíbené",
+   "by": "VitZak"
+  },
+  {
+   "scan": 316,
+   "type": "N",
+   "year": 1803,
+   "year_to": 1805,
+   "page": "344",
+   "place": "Zalíbené",
+   "by": "VitZak"
+  },
+  {
+   "scan": 324,
+   "type": "N",
+   "year": 1815,
+   "page": "353",
+   "place": "Srní",
+   "by": "VitZak"
+  },
+  {
+   "scan": 331,
+   "type": "iN",
+   "year": 1799,
+   "year_to": 1815,
+   "page": "387",
+   "note": "titulní list rejstříku",
+   "by": "VitZak"
+  },
+  {
+   "scan": 332,
+   "type": "iN",
+   "year": 1799,
+   "year_to": 1815,
+   "page": "389",
+   "letters": "A",
+   "by": "VitZak"
+  }
+ ],
+ "sources": [
+  {
+   "by": "VitZak",
+   "date": "2026-12-23"
+  }
+ ]
+}

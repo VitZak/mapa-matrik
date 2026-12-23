@@ -1,0 +1,52 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "7728c8ee-d0dd-4e30-a4d5-6b2ea17062ac",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/7728c8ee-d0dd-4e30-a4d5-6b2ea17062ac",
+ "signature": "710",
+ "parish": "Krucemburk",
+ "places": [
+  "Krucemburk"
+ ],
+ "place_codes": {
+  "Krucemburk": 76627
+ },
+ "records": {
+  "N": "1835–1851"
+ },
+ "scans": 203,
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 87,
+   "type": "N",
+   "year": 1841,
+   "months": "V–VI",
+   "page": "84",
+   "by": "VitZak"
+  },
+  {
+   "scan": 92,
+   "type": "N",
+   "year": 1841,
+   "months": "XI–XII",
+   "page": "89",
+   "by": "VitZak"
+  },
+  {
+   "scan": 94,
+   "type": "N",
+   "year": 1842,
+   "months": "I",
+   "page": "91",
+   "by": "VitZak"
+  }
+ ],
+ "sources": [
+  {
+   "by": "VitZak",
+   "date": "2026-12-23"
+  }
+ ]
+}

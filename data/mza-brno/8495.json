@@ -52,6 +52,29 @@
    "by": "xerus"
   },
   {
+   "scan": 191,
+   "type": "O",
+   "year": 1757,
+   "year_to": 1758,
+   "page": "192",
+   "by": "VitZak"
+  },
+  {
+   "scan": 203,
+   "type": "O",
+   "year": 1765,
+   "year_to": 1766,
+   "page": "204",
+   "by": "VitZak"
+  },
+  {
+   "scan": 210,
+   "type": "O",
+   "year": 1771,
+   "page": "211",
+   "by": "VitZak"
+  },
+  {
    "scan": 228,
    "type": "O",
    "year": 1782,
@@ -66,6 +89,10 @@
   {
    "by": "matriky-index",
    "date": "2026-12-20"
+  },
+  {
+   "by": "VitZak",
+   "date": "2026-12-23"
   }
  ]
 }

@@ -51,6 +51,14 @@
    "by": "xerus"
   },
   {
+   "scan": 7,
+   "type": "iO",
+   "year": 1786,
+   "year_to": 1845,
+   "letters": "D–T",
+   "by": "VitZak"
+  },
+  {
    "scan": 8,
    "year": 1786,
    "year_to": 1908,
@@ -211,6 +219,10 @@
   {
    "by": "xerus",
    "date": "2026-12-20"
+  },
+  {
+   "by": "VitZak",
+   "date": "2026-12-23"
   }
  ]
 }

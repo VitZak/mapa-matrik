@@ -43,6 +43,15 @@
  "order": "by_village",
  "points": [
   {
+   "scan": 146,
+   "type": "O",
+   "year": 1825,
+   "year_to": 1830,
+   "page": "308–309",
+   "place": "Zalíbené",
+   "by": "VitZak"
+  },
+  {
    "scan": 168,
    "type": "iO",
    "year": 1815,
@@ -55,6 +64,10 @@
   {
    "by": "VitZak",
    "date": "2026-12-20"
+  },
+  {
+   "by": "VitZak",
+   "date": "2026-12-23"
   }
  ]
 }

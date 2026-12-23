@@ -1,0 +1,207 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "7ae2f064-b9af-4259-8ada-a997137674f6",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/7ae2f064-b9af-4259-8ada-a997137674f6",
+ "signature": "6883",
+ "parish": "Krucemburk",
+ "places": [
+  "Košinov",
+  "Počernovský mlýn"
+ ],
+ "records": {
+  "N": "1784–1852",
+  "O": "1784–1896",
+  "Z": "1785–1916"
+ },
+ "scans": 79,
+ "points": [
+  {
+   "scan": 4,
+   "type": "N",
+   "year": 1784,
+   "page": "1",
+   "by": "VitZak"
+  },
+  {
+   "scan": 6,
+   "type": "N",
+   "year": 1787,
+   "year_to": 1797,
+   "page": "4",
+   "by": "VitZak"
+  },
+  {
+   "scan": 7,
+   "type": "N",
+   "year": 1797,
+   "year_to": 1799,
+   "page": "6",
+   "by": "VitZak"
+  },
+  {
+   "scan": 8,
+   "type": "N",
+   "year": 1799,
+   "year_to": 1802,
+   "page": "8",
+   "by": "VitZak"
+  },
+  {
+   "scan": 9,
+   "type": "N",
+   "year": 1802,
+   "year_to": 1803,
+   "page": "10–11",
+   "place": "Košinov",
+   "by": "VitZak"
+  },
+  {
+   "scan": 10,
+   "type": "N",
+   "year": 1804,
+   "year_to": 1806,
+   "page": "12–13",
+   "place": "Košinov",
+   "by": "VitZak"
+  },
+  {
+   "scan": 18,
+   "type": "N",
+   "year": 1827,
+   "year_to": 1829,
+   "page": "28–29",
+   "place": "Košinov",
+   "by": "VitZak"
+  },
+  {
+   "scan": 19,
+   "type": "N",
+   "year": 1830,
+   "year_to": 1832,
+   "page": "30–31",
+   "place": "Košinov",
+   "by": "VitZak"
+  },
+  {
+   "scan": 21,
+   "type": "N",
+   "year": 1835,
+   "page": "34–35",
+   "place": "Košinov",
+   "by": "VitZak"
+  },
+  {
+   "scan": 24,
+   "type": "N",
+   "year": 1837,
+   "months": "I–V",
+   "page": "40–41",
+   "place": "Košinov",
+   "by": "VitZak"
+  },
+  {
+   "scan": 27,
+   "type": "N",
+   "year": 1840,
+   "year_to": 1841,
+   "page": "46–47",
+   "place": "Košinov",
+   "by": "VitZak"
+  },
+  {
+   "scan": 30,
+   "type": "N",
+   "year": 1842,
+   "year_to": 1844,
+   "page": "52–53",
+   "place": "Košinov",
+   "by": "VitZak"
+  },
+  {
+   "scan": 50,
+   "type": "O",
+   "year": 1855,
+   "year_to": 1858,
+   "page": "92–93",
+   "place": "Košinov",
+   "by": "VitZak"
+  },
+  {
+   "scan": 60,
+   "type": "O",
+   "year": 1894,
+   "year_to": 1896,
+   "place": "Košinov",
+   "by": "VitZak"
+  },
+  {
+   "scan": 62,
+   "type": "Z",
+   "year": 1785,
+   "year_to": 1788,
+   "page": "105",
+   "by": "VitZak"
+  },
+  {
+   "scan": 63,
+   "type": "Z",
+   "year": 1789,
+   "year_to": 1803,
+   "page": "106",
+   "by": "VitZak"
+  },
+  {
+   "scan": 67,
+   "type": "Z",
+   "year": 1830,
+   "year_to": 1834,
+   "page": "114",
+   "place": "Košinov",
+   "by": "VitZak"
+  },
+  {
+   "scan": 68,
+   "type": "Z",
+   "year": 1834,
+   "year_to": 1836,
+   "page": "116",
+   "place": "Košinov",
+   "by": "VitZak"
+  },
+  {
+   "scan": 74,
+   "type": "Z",
+   "year": 1859,
+   "year_to": 1865,
+   "page": "128–129",
+   "place": "Košinov",
+   "by": "VitZak"
+  },
+  {
+   "scan": 76,
+   "type": "Z",
+   "year": 1876,
+   "year_to": 1884,
+   "page": "132–133",
+   "place": "Košinov",
+   "by": "VitZak"
+  },
+  {
+   "scan": 77,
+   "type": "Z",
+   "year": 1884,
+   "year_to": 1900,
+   "page": "134–135",
+   "place": "Košinov",
+   "by": "VitZak"
+  }
+ ],
+ "sources": [
+  {
+   "by": "VitZak",
+   "date": "2026-12-23"
+  }
+ ]
+}

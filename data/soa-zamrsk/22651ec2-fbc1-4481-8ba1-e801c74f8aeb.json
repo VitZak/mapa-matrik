@@ -1,0 +1,59 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "22651ec2-fbc1-4481-8ba1-e801c74f8aeb",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/22651ec2-fbc1-4481-8ba1-e801c74f8aeb",
+ "signature": "2985",
+ "parish": "Krucemburk",
+ "places": [
+  "Benátky",
+  "Hluboká",
+  "Chlum",
+  "Kohoutov",
+  "Košinov",
+  "Krucemburk",
+  "Nové Ransko",
+  "Počernovský mlýn",
+  "Staré Ransko",
+  "Vortová",
+  "Ždírec nad Doubravou"
+ ],
+ "place_codes": {
+  "Benátky": 195618,
+  "Hluboká": 39543,
+  "Kohoutov": 195626,
+  "Krucemburk": 76627,
+  "Nové Ransko": 195634,
+  "Staré Ransko": 154636,
+  "Ždírec nad Doubravou": 195642
+ },
+ "records": {
+  "iN": "1842–1891"
+ },
+ "scans": 81,
+ "points": [
+  {
+   "scan": 72,
+   "type": "iN",
+   "year": 1842,
+   "year_to": 1882,
+   "letters": "U",
+   "by": "VitZak"
+  },
+  {
+   "scan": 75,
+   "type": "iN",
+   "year": 1867,
+   "year_to": 1891,
+   "letters": "V–W",
+   "by": "VitZak"
+  }
+ ],
+ "sources": [
+  {
+   "by": "VitZak",
+   "date": "2026-12-23"
+  }
+ ]
+}

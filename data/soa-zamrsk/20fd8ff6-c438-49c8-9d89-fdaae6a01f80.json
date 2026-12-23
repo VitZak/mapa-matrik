@@ -63,6 +63,38 @@
  "order": "chronological",
  "points": [
   {
+   "scan": 17,
+   "type": "N",
+   "year": 1766,
+   "months": "VIII",
+   "page": "13",
+   "by": "VitZak"
+  },
+  {
+   "scan": 25,
+   "type": "N",
+   "year": 1767,
+   "months": "I–II",
+   "page": "21",
+   "by": "VitZak"
+  },
+  {
+   "scan": 55,
+   "type": "N",
+   "year": 1769,
+   "months": "I–II",
+   "page": "51",
+   "by": "VitZak"
+  },
+  {
+   "scan": 64,
+   "type": "N",
+   "year": 1769,
+   "months": "X–XI",
+   "page": "60",
+   "by": "VitZak"
+  },
+  {
    "scan": 110,
    "type": "N",
    "year": 1774,
@@ -79,10 +111,32 @@
    "by": "VitZak"
   },
   {
+   "scan": 137,
+   "type": "N",
+   "year": 1776,
+   "months": "IX–X",
+   "page": "129",
+   "by": "VitZak"
+  },
+  {
+   "scan": 139,
+   "type": "N",
+   "year": 1776,
+   "months": "XI–XII",
+   "page": "131",
+   "by": "VitZak"
+  },
+  {
    "scan": 272,
    "type": "iN",
    "year": 1765,
    "year_to": 1784,
+   "letters": "W",
+   "by": "VitZak"
+  },
+  {
+   "scan": 272,
+   "type": "iN",
    "letters": "W",
    "by": "VitZak"
   }
@@ -91,6 +145,10 @@
   {
    "by": "VitZak",
    "date": "2026-12-21"
+  },
+  {
+   "by": "VitZak",
+   "date": "2026-12-23"
   }
  ]
 }

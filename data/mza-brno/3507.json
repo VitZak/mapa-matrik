@@ -64,6 +64,51 @@
    "by": "VitZak"
   },
   {
+   "scan": 191,
+   "type": "N",
+   "year": 1797,
+   "year_to": 1799,
+   "page": "4",
+   "place": "Lhota u Olešnice",
+   "by": "VitZak"
+  },
+  {
+   "scan": 192,
+   "type": "N",
+   "year": 1800,
+   "year_to": 1802,
+   "page": "6",
+   "place": "Lhota u Olešnice",
+   "by": "VitZak"
+  },
+  {
+   "scan": 193,
+   "type": "N",
+   "year": 1803,
+   "year_to": 1804,
+   "page": "8",
+   "place": "Lhota u Olešnice",
+   "by": "VitZak"
+  },
+  {
+   "scan": 194,
+   "type": "N",
+   "year": 1805,
+   "year_to": 1806,
+   "page": "10",
+   "place": "Lhota u Olešnice",
+   "by": "VitZak"
+  },
+  {
+   "scan": 195,
+   "type": "N",
+   "year": 1806,
+   "year_to": 1808,
+   "page": "12",
+   "place": "Lhota u Olešnice",
+   "by": "VitZak"
+  },
+  {
    "scan": 199,
    "type": "N",
    "year": 1816,
@@ -81,6 +126,10 @@
   {
    "by": "VitZak",
    "date": "2026-12-22"
+  },
+  {
+   "by": "VitZak",
+   "date": "2026-12-23"
   }
  ],
  "district": "Blansko",

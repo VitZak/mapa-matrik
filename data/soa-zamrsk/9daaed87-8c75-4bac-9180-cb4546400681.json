@@ -60,6 +60,62 @@
  "order": "chronological",
  "points": [
   {
+   "scan": 28,
+   "type": "Z",
+   "year": 1731,
+   "months": "VIII–XI",
+   "page": "24",
+   "by": "VitZak"
+  },
+  {
+   "scan": 65,
+   "type": "Z",
+   "year": 1740,
+   "year_to": 1741,
+   "page": "61",
+   "by": "VitZak"
+  },
+  {
+   "scan": 138,
+   "type": "Z",
+   "year": 1761,
+   "months": "II–V",
+   "note": "list 134 vevázán obráceně, vpravo IV–V 1761",
+   "by": "VitZak"
+  },
+  {
+   "scan": 165,
+   "type": "Z",
+   "year": 1764,
+   "months": "X–XII",
+   "page": "161",
+   "by": "VitZak"
+  },
+  {
+   "scan": 183,
+   "type": "Z",
+   "year": 1767,
+   "months": "I–II",
+   "page": "179",
+   "by": "VitZak"
+  },
+  {
+   "scan": 202,
+   "type": "Z",
+   "year": 1770,
+   "months": "I–III",
+   "page": "197",
+   "by": "VitZak"
+  },
+  {
+   "scan": 206,
+   "type": "Z",
+   "year": 1770,
+   "months": "VIII",
+   "page": "201",
+   "by": "VitZak"
+  },
+  {
    "scan": 261,
    "type": "Z",
    "year": 1774,
@@ -74,6 +130,15 @@
    "year": 1779,
    "months": "XI–XII",
    "page": "285",
+   "by": "VitZak"
+  },
+  {
+   "scan": 300,
+   "type": "Z",
+   "year": 1781,
+   "year_to": 1782,
+   "page": "295",
+   "note": "na levé straně začíná leden 1782",
    "by": "VitZak"
   },
   {
@@ -98,6 +163,10 @@
   {
    "by": "VitZak",
    "date": "2026-12-21"
+  },
+  {
+   "by": "VitZak",
+   "date": "2026-12-23"
   }
  ]
 }
