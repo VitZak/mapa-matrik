@@ -1,0 +1,68 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "6925",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/6925",
+ "signature": "Matriky, kniha č. 16092",
+ "parish": "Prosetín",
+ "places": [
+  "Prosetín",
+  "Bolešín",
+  "Brťoví",
+  "Louka",
+  "Čtyři Dvory"
+ ],
+ "place_codes": {
+  "Prosetín": 133426,
+  "Bolešín": 181030,
+  "Brťoví": 133400,
+  "Čtyři Dvory": 133418
+ },
+ "records": {
+  "O": "1832–1899",
+  "iO": "1832–1899"
+ },
+ "scans": 106,
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 24,
+   "type": "O",
+   "year": 1834,
+   "page": "62",
+   "place": "Bolešín",
+   "by": "VitZak"
+  },
+  {
+   "scan": 83,
+   "type": "O",
+   "year": 1852,
+   "year_to": 1854,
+   "page": "210–211",
+   "place": "Čtyři Dvory",
+   "by": "VitZak"
+  },
+  {
+   "scan": 84,
+   "type": "O",
+   "year": 1856,
+   "year_to": 1859,
+   "page": "212–213",
+   "place": "Čtyři Dvory",
+   "by": "VitZak"
+  },
+  {
+   "scan": 100,
+   "type": "iO",
+   "letters": "F–K",
+   "by": "VitZak"
+  }
+ ],
+ "sources": [
+  {
+   "by": "VitZak",
+   "date": "2026-12-23"
+  }
+ ]
+}

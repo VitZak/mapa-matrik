@@ -1,0 +1,47 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "3517",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/3517",
+ "signature": "Matriky, kniha č. 675",
+ "parish": "Olešnice",
+ "records": {
+  "Z": "1744–1789"
+ },
+ "scans": 79,
+ "points": [
+  {
+   "scan": 66,
+   "type": "Z",
+   "year": 1787,
+   "year_to": 1788,
+   "page": "130–131",
+   "place": "Olešnice",
+   "by": "VitZak"
+  },
+  {
+   "scan": 69,
+   "type": "Z",
+   "year": 1785,
+   "year_to": 1789,
+   "page": "146–147",
+   "place": "Lhota",
+   "by": "VitZak"
+  },
+  {
+   "scan": 74,
+   "type": "Z",
+   "year": 1785,
+   "year_to": 1789,
+   "page": "170–171",
+   "by": "VitZak"
+  }
+ ],
+ "sources": [
+  {
+   "by": "VitZak",
+   "date": "2026-12-23"
+  }
+ ]
+}

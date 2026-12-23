@@ -1,0 +1,82 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "10601",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/10601",
+ "signature": "Matriky, kniha č. 679e",
+ "parish": "Olešnice",
+ "records": {
+  "iZ": "1672–1933"
+ },
+ "points": [
+  {
+   "scan": 7,
+   "type": "iZ",
+   "year": 1672,
+   "year_to": 1731,
+   "page": "12–13",
+   "letters": "C",
+   "by": "VitZak"
+  },
+  {
+   "scan": 8,
+   "type": "iZ",
+   "year": 1731,
+   "year_to": 1756,
+   "page": "14–15",
+   "letters": "C",
+   "by": "VitZak"
+  },
+  {
+   "scan": 9,
+   "type": "iZ",
+   "year": 1756,
+   "year_to": 1777,
+   "page": "16–17",
+   "letters": "C",
+   "by": "VitZak"
+  },
+  {
+   "scan": 10,
+   "type": "iZ",
+   "year": 1777,
+   "year_to": 1789,
+   "page": "18–19",
+   "letters": "C",
+   "by": "VitZak"
+  },
+  {
+   "scan": 101,
+   "type": "iZ",
+   "page": "16–17",
+   "letters": "B–C",
+   "note": "druhá část rejstříku 1790–1933, vpravo začíná C od roku 1790",
+   "by": "VitZak"
+  },
+  {
+   "scan": 105,
+   "type": "iZ",
+   "year": 1842,
+   "year_to": 1862,
+   "page": "24–25",
+   "letters": "C",
+   "by": "VitZak"
+  },
+  {
+   "scan": 109,
+   "type": "iZ",
+   "year": 1912,
+   "year_to": 1933,
+   "page": "32–33",
+   "letters": "C",
+   "by": "VitZak"
+  }
+ ],
+ "sources": [
+  {
+   "by": "VitZak",
+   "date": "2026-12-23"
+  }
+ ]
+}

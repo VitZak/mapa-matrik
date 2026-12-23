@@ -1,0 +1,38 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "8bf8d04a-0ea9-4e22-bcae-f20340efd2d2",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/8bf8d04a-0ea9-4e22-bcae-f20340efd2d2",
+ "signature": "738",
+ "parish": "Libice nad Doubravou",
+ "records": {
+  "Z": "1774–1784"
+ },
+ "scans": 28,
+ "language": "latina",
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 12,
+   "type": "Z",
+   "year": 1777,
+   "months": "IV–VIII",
+   "page": "18–19",
+   "by": "VitZak"
+  },
+  {
+   "scan": 14,
+   "type": "Z",
+   "year": 1778,
+   "page": "22–23",
+   "by": "VitZak"
+  }
+ ],
+ "sources": [
+  {
+   "by": "VitZak",
+   "date": "2026-12-22"
+  }
+ ]
+}

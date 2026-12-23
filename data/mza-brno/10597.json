@@ -15,12 +15,43 @@
    "type": "N",
    "year": 1910,
    "by": "matriky-index"
+  },
+  {
+   "scan": 59,
+   "type": "iN",
+   "year": 1837,
+   "year_to": 1854,
+   "page": "114",
+   "letters": "J",
+   "by": "VitZak"
   }
  ],
  "sources": [
   {
    "by": "matriky-index",
    "date": "2026-11-30"
+  },
+  {
+   "by": "VitZak",
+   "date": "2026-12-22"
   }
- ]
+ ],
+ "district": "Blansko",
+ "places": [
+  "Olešnice",
+  "Crhov",
+  "Kněževes",
+  "Křtěnov",
+  "Lhota u Olešnice",
+  "Ústup"
+ ],
+ "place_codes": {
+  "Olešnice": 110418,
+  "Crhov": 17922,
+  "Kněževes": 66885,
+  "Křtěnov": 76694,
+  "Lhota u Olešnice": 81205,
+  "Ústup": 142379
+ },
+ "scans": 179
 }

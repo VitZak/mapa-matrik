@@ -39,17 +39,67 @@
    "by": "matriky-index"
   },
   {
+   "scan": 181,
+   "type": "N",
+   "year": 1811,
+   "year_to": 1814,
+   "page": "20",
+   "place": "Ústup",
+   "by": "VitZak"
+  },
+  {
    "scan": 187,
    "type": "N",
    "year": 1828,
    "months": "IX",
    "by": "matriky-index"
+  },
+  {
+   "scan": 190,
+   "type": "N",
+   "year": 1792,
+   "year_to": 1796,
+   "page": "2",
+   "place": "Lhota u Olešnice",
+   "by": "VitZak"
+  },
+  {
+   "scan": 199,
+   "type": "N",
+   "year": 1816,
+   "year_to": 1819,
+   "page": "20",
+   "place": "Lhota u Olešnice",
+   "by": "VitZak"
   }
  ],
  "sources": [
   {
    "by": "matriky-index",
    "date": "2026-11-30"
+  },
+  {
+   "by": "VitZak",
+   "date": "2026-12-22"
   }
- ]
+ ],
+ "district": "Blansko",
+ "places": [
+  "Olešnice",
+  "Crhov",
+  "Kněževes",
+  "Křtěnov",
+  "Lhota u Olešnice",
+  "Ústup"
+ ],
+ "place_codes": {
+  "Olešnice": 110418,
+  "Crhov": 17922,
+  "Kněževes": 66885,
+  "Křtěnov": 76694,
+  "Lhota u Olešnice": 81205,
+  "Ústup": 142379
+ },
+ "scans": 274,
+ "order": "by_village"
 }

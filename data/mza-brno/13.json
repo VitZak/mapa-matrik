@@ -23,12 +23,24 @@
    "year": 1921,
    "months": "IV",
    "by": "matriky-index"
+  },
+  {
+   "scan": 128,
+   "type": "O",
+   "year": 1915,
+   "page": "287",
+   "place": "Synalov",
+   "by": "VitZak"
   }
  ],
  "sources": [
   {
    "by": "matriky-index",
    "date": "2026-11-18"
+  },
+  {
+   "by": "VitZak",
+   "date": "2026-12-23"
   }
  ]
 }

@@ -1,0 +1,51 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "3504",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/3504",
+ "signature": "659",
+ "parish": "Olešnice",
+ "places": [
+  "Olešnice",
+  "Crhov",
+  "Lhota u Olešnice",
+  "Louka",
+  "Prosetín"
+ ],
+ "place_codes": {
+  "Olešnice": 110418,
+  "Crhov": 17922,
+  "Lhota u Olešnice": 81205,
+  "Louka": 87181
+ },
+ "records": {
+  "N": "1663–1743"
+ },
+ "scans": 378,
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 248,
+   "type": "N",
+   "year": 1717,
+   "page": "704",
+   "note": "na str. 704 končí rok 1717, rok 1718 pokračuje na str. 707; list se str. 705 patří do roku 1720",
+   "by": "VitZak"
+  },
+  {
+   "scan": 252,
+   "type": "N",
+   "year": 1718,
+   "months": "VI–VII",
+   "page": "712",
+   "by": "VitZak"
+  }
+ ],
+ "sources": [
+  {
+   "by": "VitZak",
+   "date": "2026-12-22"
+  }
+ ]
+}

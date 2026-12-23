@@ -57,12 +57,24 @@
    "months": "X–II",
    "place": "Letovice",
    "by": "theczechr"
+  },
+  {
+   "scan": 137,
+   "type": "O",
+   "year": 1912,
+   "page": "276",
+   "place": "Letovice",
+   "by": "VitZak"
   }
  ],
  "sources": [
   {
    "by": "theczechr",
    "date": "2026-11-30"
+  },
+  {
+   "by": "VitZak",
+   "date": "2026-12-22"
   }
  ]
 }

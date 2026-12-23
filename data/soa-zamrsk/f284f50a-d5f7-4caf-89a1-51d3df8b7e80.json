@@ -28,6 +28,124 @@
  "order": "chronological",
  "points": [
   {
+   "scan": 8,
+   "type": "N",
+   "year": 1679,
+   "months": "IV–IX",
+   "page": "4–5",
+   "by": "VitZak"
+  },
+  {
+   "scan": 10,
+   "type": "N",
+   "year": 1680,
+   "page": "9",
+   "by": "VitZak"
+  },
+  {
+   "scan": 11,
+   "type": "N",
+   "year": 1680,
+   "months": "II–V",
+   "page": "10–11",
+   "by": "VitZak"
+  },
+  {
+   "scan": 14,
+   "type": "N",
+   "year": 1682,
+   "page": "16",
+   "by": "VitZak"
+  },
+  {
+   "scan": 19,
+   "type": "N",
+   "year": 1684,
+   "months": "V–IX",
+   "page": "26",
+   "by": "VitZak"
+  },
+  {
+   "scan": 25,
+   "type": "N",
+   "year": 1687,
+   "months": "I–IV",
+   "page": "38–39",
+   "by": "VitZak"
+  },
+  {
+   "scan": 36,
+   "type": "N",
+   "year": 1691,
+   "months": "III–VIII",
+   "page": "60",
+   "by": "VitZak"
+  },
+  {
+   "scan": 47,
+   "type": "N",
+   "year": 1695,
+   "year_to": 1696,
+   "page": "82–83",
+   "by": "VitZak"
+  },
+  {
+   "scan": 53,
+   "type": "N",
+   "year": 1698,
+   "months": "V–XI",
+   "page": "94",
+   "by": "VitZak"
+  },
+  {
+   "scan": 55,
+   "type": "N",
+   "year": 1699,
+   "months": "IV–XI",
+   "page": "98",
+   "by": "VitZak"
+  },
+  {
+   "scan": 88,
+   "type": "N",
+   "year": 1707,
+   "year_to": 1708,
+   "page": "164–165",
+   "by": "VitZak"
+  },
+  {
+   "scan": 93,
+   "type": "N",
+   "year": 1708,
+   "year_to": 1709,
+   "page": "174–175",
+   "by": "VitZak"
+  },
+  {
+   "scan": 95,
+   "type": "N",
+   "year": 1709,
+   "months": "III–V",
+   "page": "178–179",
+   "by": "VitZak"
+  },
+  {
+   "scan": 104,
+   "type": "N",
+   "year": 1710,
+   "months": "X–XII",
+   "page": "196–197",
+   "by": "VitZak"
+  },
+  {
+   "scan": 119,
+   "type": "N",
+   "year": 1713,
+   "months": "VIII–IX",
+   "page": "226–227",
+   "by": "VitZak"
+  },
+  {
    "scan": 127,
    "type": "N",
    "year": 1715,
@@ -66,12 +184,238 @@
    "months": "IV–VII",
    "page": "358–359",
    "by": "VitZak"
+  },
+  {
+   "scan": 211,
+   "type": "N",
+   "year": 1729,
+   "months": "VIII–X",
+   "page": "410",
+   "by": "VitZak"
+  },
+  {
+   "scan": 216,
+   "type": "O",
+   "year": 1682,
+   "page": "6–7",
+   "by": "VitZak"
+  },
+  {
+   "scan": 221,
+   "type": "O",
+   "year": 1686,
+   "year_to": 1688,
+   "page": "16",
+   "by": "VitZak"
+  },
+  {
+   "scan": 230,
+   "type": "O",
+   "year": 1700,
+   "year_to": 1702,
+   "page": "34–35",
+   "by": "VitZak"
+  },
+  {
+   "scan": 238,
+   "type": "O",
+   "year": 1707,
+   "months": "I–II",
+   "page": "50–51",
+   "by": "VitZak"
+  },
+  {
+   "scan": 240,
+   "type": "O",
+   "year": 1707,
+   "year_to": 1708,
+   "page": "54–55",
+   "by": "VitZak"
+  },
+  {
+   "scan": 246,
+   "type": "O",
+   "year": 1710,
+   "year_to": 1711,
+   "page": "66",
+   "by": "VitZak"
+  },
+  {
+   "scan": 264,
+   "type": "O",
+   "year": 1719,
+   "year_to": 1720,
+   "page": "102",
+   "by": "VitZak"
+  },
+  {
+   "scan": 296,
+   "type": "O",
+   "year": 1729,
+   "year_to": 1730,
+   "page": "166",
+   "by": "VitZak"
+  },
+  {
+   "scan": 309,
+   "type": "O",
+   "year": 1733,
+   "months": "II",
+   "page": "193",
+   "by": "VitZak"
+  },
+  {
+   "scan": 328,
+   "type": "Z",
+   "year": 1679,
+   "months": "I–III",
+   "by": "VitZak"
+  },
+  {
+   "scan": 330,
+   "type": "Z",
+   "year": 1679,
+   "year_to": 1680,
+   "page": "4",
+   "by": "VitZak"
+  },
+  {
+   "scan": 332,
+   "type": "Z",
+   "year": 1681,
+   "year_to": 1682,
+   "page": "8",
+   "by": "VitZak"
+  },
+  {
+   "scan": 334,
+   "type": "Z",
+   "year": 1682,
+   "year_to": 1683,
+   "page": "12",
+   "by": "VitZak"
+  },
+  {
+   "scan": 337,
+   "type": "Z",
+   "year": 1684,
+   "year_to": 1685,
+   "page": "18",
+   "by": "VitZak"
+  },
+  {
+   "scan": 339,
+   "type": "Z",
+   "year": 1685,
+   "year_to": 1686,
+   "page": "22",
+   "by": "VitZak"
+  },
+  {
+   "scan": 340,
+   "type": "Z",
+   "year": 1686,
+   "year_to": 1687,
+   "page": "24",
+   "by": "VitZak"
+  },
+  {
+   "scan": 349,
+   "type": "Z",
+   "year": 1694,
+   "year_to": 1695,
+   "page": "42",
+   "by": "VitZak"
+  },
+  {
+   "scan": 360,
+   "type": "Z",
+   "year": 1706,
+   "months": "II–IX",
+   "page": "64",
+   "by": "VitZak"
+  },
+  {
+   "scan": 363,
+   "type": "Z",
+   "year": 1707,
+   "year_to": 1708,
+   "page": "70",
+   "by": "VitZak"
+  },
+  {
+   "scan": 369,
+   "type": "Z",
+   "year": 1712,
+   "year_to": 1713,
+   "page": "82",
+   "by": "VitZak"
+  },
+  {
+   "scan": 376,
+   "type": "Z",
+   "year": 1717,
+   "months": "VI–XI",
+   "page": "96",
+   "by": "VitZak"
+  },
+  {
+   "scan": 380,
+   "type": "Z",
+   "year": 1719,
+   "year_to": 1720,
+   "page": "104",
+   "by": "VitZak"
+  },
+  {
+   "scan": 381,
+   "type": "Z",
+   "year": 1720,
+   "months": "III–VII",
+   "page": "106",
+   "by": "VitZak"
+  },
+  {
+   "scan": 383,
+   "type": "Z",
+   "year": 1721,
+   "months": "I–VII",
+   "page": "110",
+   "by": "VitZak"
+  },
+  {
+   "scan": 394,
+   "type": "Z",
+   "year": 1727,
+   "year_to": 1728,
+   "page": "132",
+   "by": "VitZak"
+  },
+  {
+   "scan": 397,
+   "type": "Z",
+   "year": 1729,
+   "months": "IV–XII",
+   "page": "138",
+   "by": "VitZak"
+  },
+  {
+   "scan": 408,
+   "type": "Z",
+   "year": 1733,
+   "year_to": 1734,
+   "page": "160",
+   "by": "VitZak"
   }
  ],
  "sources": [
   {
    "by": "VitZak",
    "date": "2026-12-21"
+  },
+  {
+   "by": "VitZak",
+   "date": "2026-12-22"
   }
  ]
 }

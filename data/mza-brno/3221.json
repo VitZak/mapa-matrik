@@ -1,0 +1,42 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "3221",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/3221",
+ "signature": "410",
+ "parish": "Křetín",
+ "district": "Blansko",
+ "places": [
+  "Křetín",
+  "Dolní Poříčí",
+  "Prostřední Poříčí",
+  "Vřesice",
+  "Vranová"
+ ],
+ "place_codes": {
+  "Křetín": 76171,
+  "Dolní Poříčí": 76163,
+  "Prostřední Poříčí": 133817,
+  "Vřesice": 159468,
+  "Vranová": 185434
+ },
+ "records": {
+  "iO": "1845–1904"
+ },
+ "scans": 37,
+ "points": [
+  {
+   "scan": 14,
+   "type": "iO",
+   "letters": "J",
+   "by": "VitZak"
+  }
+ ],
+ "sources": [
+  {
+   "by": "VitZak",
+   "date": "2026-12-22"
+  }
+ ]
+}

@@ -1,0 +1,126 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "ac33686f-190b-4a72-a8a7-634d0a57ad90",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/ac33686f-190b-4a72-a8a7-634d0a57ad90",
+ "signature": "639",
+ "parish": "Libice nad Doubravou",
+ "records": {
+  "N": "1669–1678",
+  "O": "1669–1678"
+ },
+ "scans": 63,
+ "points": [
+  {
+   "scan": 22,
+   "type": "N",
+   "year": 1673,
+   "page": "36",
+   "by": "VitZak"
+  },
+  {
+   "scan": 24,
+   "type": "N",
+   "year": 1673,
+   "page": "41",
+   "by": "VitZak"
+  },
+  {
+   "scan": 26,
+   "type": "N",
+   "year": 1673,
+   "year_to": 1674,
+   "page": "44",
+   "by": "VitZak"
+  },
+  {
+   "scan": 37,
+   "type": "N",
+   "year": 1676,
+   "months": "IX–XII",
+   "page": "66",
+   "by": "VitZak"
+  },
+  {
+   "scan": 39,
+   "type": "N",
+   "year": 1677,
+   "page": "70",
+   "by": "VitZak"
+  },
+  {
+   "scan": 44,
+   "type": "N",
+   "year": 1678,
+   "page": "81",
+   "by": "VitZak"
+  },
+  {
+   "scan": 45,
+   "type": "N",
+   "year": 1678,
+   "page": "82",
+   "by": "VitZak"
+  },
+  {
+   "scan": 52,
+   "type": "O",
+   "year": 1669,
+   "page": "1",
+   "by": "VitZak"
+  },
+  {
+   "scan": 56,
+   "type": "O",
+   "year": 1672,
+   "page": "8",
+   "by": "VitZak"
+  },
+  {
+   "scan": 57,
+   "type": "O",
+   "year": 1673,
+   "page": "10",
+   "by": "VitZak"
+  },
+  {
+   "scan": 59,
+   "type": "O",
+   "year": 1674,
+   "year_to": 1675,
+   "page": "14",
+   "by": "VitZak"
+  },
+  {
+   "scan": 60,
+   "type": "O",
+   "year": 1675,
+   "year_to": 1676,
+   "page": "16",
+   "by": "VitZak"
+  },
+  {
+   "scan": 61,
+   "type": "O",
+   "year": 1676,
+   "year_to": 1677,
+   "page": "18",
+   "by": "VitZak"
+  },
+  {
+   "scan": 63,
+   "type": "O",
+   "year": 1678,
+   "months": "I–XI",
+   "page": "22",
+   "by": "VitZak"
+  }
+ ],
+ "sources": [
+  {
+   "by": "VitZak",
+   "date": "2026-12-22"
+  }
+ ]
+}

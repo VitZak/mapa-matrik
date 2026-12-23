@@ -1,0 +1,48 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "15412",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/15412",
+ "signature": "16099",
+ "parish": "Prosetín",
+ "district": "Žďár nad Sázavou",
+ "places": [
+  "Prosetín",
+  "Bolešín",
+  "Brťoví",
+  "Čtyři Dvory",
+  "Louka"
+ ],
+ "place_codes": {
+  "Prosetín": 133426,
+  "Bolešín": 181030,
+  "Brťoví": 133400,
+  "Čtyři Dvory": 133418
+ },
+ "records": {
+  "iO": "1900–1949"
+ },
+ "scans": 22,
+ "language": "čeština",
+ "points": [
+  {
+   "scan": 5,
+   "type": "iO",
+   "letters": "C–Č",
+   "by": "VitZak"
+  },
+  {
+   "scan": 10,
+   "type": "iO",
+   "letters": "J",
+   "by": "VitZak"
+  }
+ ],
+ "sources": [
+  {
+   "by": "VitZak",
+   "date": "2026-12-22"
+  }
+ ]
+}

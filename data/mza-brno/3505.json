@@ -11,6 +11,38 @@
  },
  "points": [
   {
+   "scan": 113,
+   "type": "N",
+   "year": 1769,
+   "page": "222–223",
+   "by": "VitZak"
+  },
+  {
+   "scan": 114,
+   "type": "N",
+   "year": 1769,
+   "year_to": 1770,
+   "page": "224–225",
+   "by": "VitZak"
+  },
+  {
+   "scan": 178,
+   "type": "N",
+   "year": 1785,
+   "year_to": 1789,
+   "page": "356–357",
+   "place": "Lhota",
+   "by": "VitZak"
+  },
+  {
+   "scan": 180,
+   "type": "N",
+   "year": 1787,
+   "year_to": 1789,
+   "page": "364–365",
+   "by": "VitZak"
+  },
+  {
    "scan": 185,
    "type": "N",
    "year": 1788,
@@ -22,6 +54,10 @@
   {
    "by": "matriky-index",
    "date": "2026-12-11"
+  },
+  {
+   "by": "VitZak",
+   "date": "2026-12-23"
   }
  ]
 }

@@ -11,17 +11,66 @@
  },
  "points": [
   {
+   "scan": 145,
+   "type": "Z",
+   "year": 1832,
+   "year_to": 1833,
+   "page": "2–3",
+   "place": "Křtěnov",
+   "by": "VitZak"
+  },
+  {
+   "scan": 152,
+   "type": "Z",
+   "year": 1847,
+   "year_to": 1848,
+   "page": "16–17",
+   "place": "Křtěnov",
+   "by": "VitZak"
+  },
+  {
    "scan": 164,
    "type": "Z",
    "year": 1875,
    "months": "III",
    "by": "matriky-index"
+  },
+  {
+   "scan": 168,
+   "type": "Z",
+   "year": 1833,
+   "year_to": 1835,
+   "page": "2–3",
+   "place": "Ústup",
+   "by": "VitZak"
+  },
+  {
+   "scan": 187,
+   "type": "Z",
+   "year": 1833,
+   "year_to": 1835,
+   "page": "2–3",
+   "place": "Lhota",
+   "by": "VitZak"
+  },
+  {
+   "scan": 194,
+   "type": "Z",
+   "year": 1854,
+   "year_to": 1857,
+   "page": "16–17",
+   "place": "Lhota",
+   "by": "VitZak"
   }
  ],
  "sources": [
   {
    "by": "matriky-index",
    "date": "2026-12-11"
+  },
+  {
+   "by": "VitZak",
+   "date": "2026-12-23"
   }
  ]
 }
