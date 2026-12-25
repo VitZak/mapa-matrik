@@ -29,12 +29,39 @@
    "months": "IV–VI",
    "page": "118",
    "by": "VitZak"
+  },
+  {
+   "scan": 401,
+   "type": "O",
+   "year": 1755,
+   "months": "X–XI",
+   "page": "402",
+   "by": "VitZak"
+  },
+  {
+   "scan": 413,
+   "type": "O",
+   "year": 1759,
+   "page": "414",
+   "by": "VitZak"
+  },
+  {
+   "scan": 420,
+   "type": "O",
+   "year": 1760,
+   "year_to": 1761,
+   "page": "420",
+   "by": "VitZak"
   }
  ],
  "sources": [
   {
    "by": "VitZak",
    "date": "2026-12-23"
+  },
+  {
+   "by": "VitZak",
+   "date": "2026-12-24"
   }
  ]
 }

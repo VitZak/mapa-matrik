@@ -1,0 +1,31 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "7780",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/7780",
+ "signature": "6989",
+ "parish": "Telč",
+ "records": {
+  "O": "1769–1833"
+ },
+ "scans": 272,
+ "order": "mixed",
+ "points": [
+  {
+   "scan": 17,
+   "type": "O",
+   "year": 1772,
+   "year_to": 1773,
+   "page": "28",
+   "note": "vlevo oddíl Myslová 1772, vpravo začátek 1773",
+   "by": "VitZak"
+  }
+ ],
+ "sources": [
+  {
+   "by": "VitZak",
+   "date": "2026-12-25"
+  }
+ ]
+}

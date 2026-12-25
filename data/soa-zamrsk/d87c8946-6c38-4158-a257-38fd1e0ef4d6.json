@@ -1,0 +1,48 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "d87c8946-6c38-4158-a257-38fd1e0ef4d6",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/d87c8946-6c38-4158-a257-38fd1e0ef4d6",
+ "signature": "3726",
+ "parish": "Hrochův Týnec",
+ "places": [
+  "Nabočany",
+  "Libanice"
+ ],
+ "place_codes": {
+  "Nabočany": 100986,
+  "Libanice": 41734
+ },
+ "records": {
+  "N": "1857–1884"
+ },
+ "scans": 144,
+ "language": "čeština",
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 66,
+   "type": "N",
+   "year": 1865,
+   "page": "75",
+   "place": "Nabočany",
+   "by": "VitZak"
+  },
+  {
+   "scan": 134,
+   "type": "N",
+   "year": 1878,
+   "year_to": 1879,
+   "page": "150",
+   "place": "Libanice",
+   "by": "VitZak"
+  }
+ ],
+ "sources": [
+  {
+   "by": "VitZak",
+   "date": "2026-12-24"
+  }
+ ]
+}

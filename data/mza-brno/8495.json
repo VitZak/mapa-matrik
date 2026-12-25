@@ -193,6 +193,13 @@
    "by": "xerus"
   },
   {
+   "scan": 91,
+   "type": "N",
+   "year": 1763,
+   "months": "I–V",
+   "by": "VitZak"
+  },
+  {
    "scan": 114,
    "type": "N",
    "year": 1768,
@@ -743,6 +750,10 @@
   {
    "by": "xerus",
    "date": "2026-12-23"
+  },
+  {
+   "by": "VitZak",
+   "date": "2026-12-25"
   }
  ]
 }

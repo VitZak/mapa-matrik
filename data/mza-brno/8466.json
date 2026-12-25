@@ -87,12 +87,41 @@
    "year": 1737,
    "year_to": 1759,
    "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 101,
+   "type": "iN",
+   "year": 1730,
+   "year_to": 1731,
+   "letters": "P",
+   "note": "začátek písmene P",
+   "by": "VitZak"
+  },
+  {
+   "scan": 105,
+   "type": "iN",
+   "year": 1745,
+   "year_to": 1751,
+   "letters": "P",
+   "by": "VitZak"
+  },
+  {
+   "scan": 109,
+   "type": "iN",
+   "year": 1764,
+   "year_to": 1767,
+   "letters": "P",
+   "by": "VitZak"
   }
  ],
  "sources": [
   {
    "by": "agentperi1492-cell",
    "date": "2026-12-15"
+  },
+  {
+   "by": "VitZak",
+   "date": "2026-12-25"
   }
  ]
 }

@@ -76,6 +76,22 @@
    "by": "matriky-index"
   },
   {
+   "scan": 189,
+   "type": "N",
+   "year": 1749,
+   "months": "V–VII",
+   "page": "374",
+   "by": "VitZak"
+  },
+  {
+   "scan": 219,
+   "type": "N",
+   "year": 1756,
+   "months": "II–IV",
+   "page": "434",
+   "by": "VitZak"
+  },
+  {
    "scan": 281,
    "type": "O",
    "year": 1730,
@@ -111,6 +127,14 @@
    "by": "matriky-index"
   },
   {
+   "scan": 354,
+   "type": "O",
+   "year": 1765,
+   "months": "VIII–XI",
+   "page": "712",
+   "by": "VitZak"
+  },
+  {
    "scan": 363,
    "type": "O",
    "year": 1768,
@@ -143,6 +167,10 @@
   {
    "by": "matriky-index",
    "date": "2026-12-20"
+  },
+  {
+   "by": "VitZak",
+   "date": "2026-12-24"
   }
  ]
 }

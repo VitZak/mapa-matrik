@@ -1,0 +1,29 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "0e1b2710-ff07-47d9-b336-7a6245f246a9",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/0e1b2710-ff07-47d9-b336-7a6245f246a9",
+ "signature": "6991",
+ "parish": "Žumberk",
+ "records": {
+  "O": "1898–1911"
+ },
+ "scans": 186,
+ "language": "čeština",
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 67,
+   "type": "O",
+   "year": 1902,
+   "by": "VitZak"
+  }
+ ],
+ "sources": [
+  {
+   "by": "VitZak",
+   "date": "2026-12-24"
+  }
+ ]
+}

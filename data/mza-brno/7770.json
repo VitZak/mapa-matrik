@@ -53,12 +53,44 @@
    "by": "xerus"
   },
   {
+   "scan": 121,
+   "type": "N",
+   "year": 1744,
+   "months": "IX–X",
+   "page": "236–237",
+   "by": "VitZak"
+  },
+  {
    "scan": 138,
    "type": "N",
    "page": "270–271",
    "year": 1747,
    "months": "I",
    "by": "xerus"
+  },
+  {
+   "scan": 249,
+   "type": "N",
+   "year": 1762,
+   "months": "VII–IX",
+   "page": "492",
+   "by": "VitZak"
+  },
+  {
+   "scan": 252,
+   "type": "N",
+   "year": 1763,
+   "months": "I",
+   "page": "498",
+   "by": "VitZak"
+  },
+  {
+   "scan": 266,
+   "type": "N",
+   "year": 1764,
+   "months": "IX–X",
+   "page": "526",
+   "by": "VitZak"
   },
   {
    "scan": 303,
@@ -195,12 +227,127 @@
    "by": "xerus"
   },
   {
+   "scan": 380,
+   "type": "O",
+   "year": 1754,
+   "page": "754",
+   "note": "vlevo dole nadpis Anno 1754, nad ním konec roku 1753",
+   "by": "VitZak"
+  },
+  {
+   "scan": 384,
+   "type": "O",
+   "year": 1755,
+   "page": "762",
+   "note": "titulní strana roku 1755",
+   "by": "VitZak"
+  },
+  {
+   "scan": 387,
+   "type": "O",
+   "year": 1755,
+   "page": "762",
+   "note": "oddíl filiálního kostela sv. Václava v Kostelní Myslové",
+   "by": "VitZak"
+  },
+  {
+   "scan": 388,
+   "type": "O",
+   "year": 1756,
+   "page": "770",
+   "note": "nadpis Anno 1756",
+   "by": "VitZak"
+  },
+  {
+   "scan": 390,
+   "type": "O",
+   "year": 1756,
+   "page": "775",
+   "note": "oddíl filiálního kostela sv. Václava v Kostelní Myslové",
+   "by": "VitZak"
+  },
+  {
+   "scan": 391,
+   "type": "O",
+   "year": 1756,
+   "year_to": 1757,
+   "page": "776–777",
+   "note": "vpravo začátek 1757",
+   "by": "VitZak"
+  },
+  {
+   "scan": 393,
+   "type": "O",
+   "year": 1757,
+   "year_to": 1758,
+   "page": "780",
+   "note": "konec roku 1757, oddíl filiálního kostela sv. Václava v Kostelní Myslové, pak nadpis Anno 1758",
+   "by": "VitZak"
+  },
+  {
+   "scan": 396,
+   "type": "O",
+   "year": 1758,
+   "months": "XI–XII",
+   "page": "786",
+   "note": "konec roku 1758, bez oddílu filiálního kostela",
+   "by": "VitZak"
+  },
+  {
    "scan": 400,
    "type": "O",
    "page": "794–795",
    "year": 1759,
    "months": "XI",
    "by": "xerus"
+  },
+  {
+   "scan": 400,
+   "type": "O",
+   "year": 1759,
+   "page": "794",
+   "note": "vpravo začíná oddíl filiálního kostela sv. Václava v Kostelní Myslové",
+   "by": "VitZak"
+  },
+  {
+   "scan": 401,
+   "type": "O",
+   "year": 1760,
+   "page": "796",
+   "note": "vlevo dole nadpis Anno 1760",
+   "by": "VitZak"
+  },
+  {
+   "scan": 403,
+   "type": "O",
+   "year": 1760,
+   "page": "800",
+   "note": "konec roku 1760, vpravo dole oddíl filiálního kostela sv. Václava v Kostelní Myslové",
+   "by": "VitZak"
+  },
+  {
+   "scan": 406,
+   "type": "O",
+   "year": 1761,
+   "page": "806",
+   "note": "konec roku 1761, vpravo oddíl filiálního kostela sv. Václava v Kostelní Myslové",
+   "by": "VitZak"
+  },
+  {
+   "scan": 407,
+   "type": "O",
+   "year": 1762,
+   "page": "808",
+   "note": "nadpis Anno 1762",
+   "by": "VitZak"
+  },
+  {
+   "scan": 410,
+   "type": "O",
+   "year": 1763,
+   "page": "814",
+   "note": "rok 1763 začíná na předchozím snímku vpravo",
+   "by": "VitZak"
   },
   {
    "scan": 424,
@@ -246,6 +393,10 @@
   },
   {
    "by": "xerus",
+   "date": "2026-12-25"
+  },
+  {
+   "by": "VitZak",
    "date": "2026-12-25"
   }
  ]

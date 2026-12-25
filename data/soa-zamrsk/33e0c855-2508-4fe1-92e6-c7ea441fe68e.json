@@ -1,0 +1,67 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "33e0c855-2508-4fe1-92e6-c7ea441fe68e",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/33e0c855-2508-4fe1-92e6-c7ea441fe68e",
+ "signature": "6990",
+ "parish": "Žumberk",
+ "places": [
+  "Bítovany",
+  "Bítovánky",
+  "Bošov",
+  "Částkov",
+  "Loučky",
+  "Lukavice",
+  "Lukavička",
+  "Podlíšťany",
+  "Prostějov",
+  "Radochlín",
+  "Smrček",
+  "Švihov",
+  "Vížky",
+  "Studená Voda",
+  "Zaječice",
+  "Žumberk"
+ ],
+ "place_codes": {
+  "Bítovany": 4898,
+  "Bítovánky": 4880,
+  "Bošov": 164658,
+  "Částkov": 197815,
+  "Loučky": 198081,
+  "Lukavice": 88901,
+  "Lukavička": 88919,
+  "Podlíšťany": 124001,
+  "Prostějov": 197823,
+  "Radochlín": 124010,
+  "Smrček": 42005,
+  "Švihov": 164682,
+  "Vížky": 124028,
+  "Studená Voda": 190357,
+  "Zaječice": 190365,
+  "Žumberk": 197831
+ },
+ "records": {
+  "O": "1871–1897"
+ },
+ "scans": 311,
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 11,
+   "type": "O",
+   "year": 1876,
+   "months": "II–VIII",
+   "page": "8",
+   "place": "Bítovany",
+   "by": "VitZak"
+  }
+ ],
+ "sources": [
+  {
+   "by": "VitZak",
+   "date": "2026-12-24"
+  }
+ ]
+}

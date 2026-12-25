@@ -1,0 +1,45 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "efc24f3b-e7d4-448c-9ddc-b8b8624bc119",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/efc24f3b-e7d4-448c-9ddc-b8b8624bc119",
+ "signature": "1069",
+ "parish": "Žumberk",
+ "records": {
+  "iN": "1730–1865"
+ },
+ "scans": 160,
+ "points": [
+  {
+   "scan": 36,
+   "type": "iN",
+   "year": 1731,
+   "page": "81",
+   "letters": "F",
+   "by": "VitZak"
+  },
+  {
+   "scan": 47,
+   "type": "iN",
+   "year": 1730,
+   "page": "105",
+   "letters": "H",
+   "by": "VitZak"
+  },
+  {
+   "scan": 97,
+   "type": "iN",
+   "year": 1760,
+   "year_to": 1776,
+   "letters": "P",
+   "by": "VitZak"
+  }
+ ],
+ "sources": [
+  {
+   "by": "VitZak",
+   "date": "2026-12-24"
+  }
+ ]
+}
